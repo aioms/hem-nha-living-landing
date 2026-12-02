@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
-const OPENING = '2026-12-15';
-const OPENING_CHECKOUT_MIN = '2026-12-16';
+const OPENING = '2026-12-20';
+const OPENING_CHECKOUT_MIN = '2026-12-21';
 
 test.beforeEach(async ({ page }) => {
   await page.route('**/*', route =>
@@ -34,7 +34,7 @@ test('booking blocks continue when check-in is before opening (vi)', async ({ pa
   await openBookingModal(page);
   await page.locator('#checkin').fill('2026-12-01');
   await page.locator('#checkin').blur();
-  await expect(page.getByRole('alert')).toHaveText('Hẻm Nhà nhận khách từ 15/12/2026.');
+  await expect(page.getByRole('alert')).toHaveText('Hẻm Nhà nhận khách từ 20/12/2026.');
   await expect(page.getByRole('button', { name: /Tiếp tục chọn phòng/ })).toBeDisabled();
 });
 
@@ -44,7 +44,7 @@ test('booking monthly start date uses opening min and validation', async ({ page
   await expect(page.locator('#monthstart')).toHaveAttribute('min', OPENING);
   await page.locator('#monthstart').fill('2026-11-20');
   await page.locator('#monthstart').blur();
-  await expect(page.getByRole('alert')).toHaveText('Hẻm Nhà nhận khách từ 15/12/2026.');
+  await expect(page.getByRole('alert')).toHaveText('Hẻm Nhà nhận khách từ 20/12/2026.');
   await expect(page.getByRole('button', { name: /Tiếp tục chọn phòng/ })).toBeDisabled();
 });
 
@@ -72,6 +72,6 @@ test('booking blocks continue when check-in is before opening (en)', async ({ pa
   await page.getByRole('complementary', { name: /Check availability/i }).getByRole('button').click();
   await page.locator('#checkin').fill('2026-12-10');
   await page.locator('#checkin').blur();
-  await expect(page.getByRole('alert')).toHaveText('We welcome guests from 15 Dec 2026.');
+  await expect(page.getByRole('alert')).toHaveText('We welcome guests from 20 Dec 2026.');
   await expect(page.getByRole('button', { name: /Continue to Select Room/ })).toBeDisabled();
 });

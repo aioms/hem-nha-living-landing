@@ -59,7 +59,7 @@ const homestayVi: LandingContent = {
   h1: 'Homestay Quận 7 trong hẻm Tân Thuận',
   intro: [
     'Hẻm Nhà Living là ngôi nhà 5 tầng ở Tân Thuận, Quận 7, với bốn phòng homestay mang tên Sớm Mai, Mơ Trưa, Hoàng Hôn và Đêm Sao. Đây không phải khách sạn và không có phòng theo giờ: mỗi phòng dành cho 2 người lớn, nhận phòng từ 14:00.',
-    'Hẻm Nhà dự kiến đón khách từ tháng 12/2026. Nhiều bài về homestay Quận 7 tập trung vào Phú Mỹ Hưng hoặc Tân Quy; Hẻm Nhà ở Tân Thuận, là nhà 5 tầng có cafe và rooftop.',
+    'Hẻm Nhà dự kiến đón khách từ 20/12/2026. Nhiều bài về homestay Quận 7 tập trung vào Phú Mỹ Hưng hoặc Tân Quy; Hẻm Nhà ở Tân Thuận, là nhà 5 tầng có cafe và rooftop.',
   ],
   sections: [
     { id: 'vi-tri', h2: 'Hẻm Nhà Living ở đâu trong Quận 7?', paragraphs: [
@@ -95,10 +95,10 @@ const homestayVi: LandingContent = {
     { q: 'Check-in, check-out lúc mấy giờ?', a: 'Check-in từ 14:00 và check-out trước 12:00. Nếu cần nhận phòng sớm, hãy liên hệ trước để Hẻm Nhà kiểm tra tình trạng phòng.' },
     { q: 'Hủy phòng miễn phí trước bao lâu? Cọc bao nhiêu?', a: 'Hủy miễn phí trước giờ nhận phòng ít nhất 48 giờ; dưới 48 giờ hoặc không đến thì không hoàn tiền. Homestay ngắn ngày đặt cọc 50%.' },
     { q: 'Hẻm Nhà có giờ giới nghiêm không?', a: 'Không. Bạn ra vào 24/7 bằng khóa thông minh. Giờ yên tĩnh 22:00–07:00 là quy định giữ yên cho nhà, không phải giờ giới nghiêm.' },
-    { q: 'Khi nào Hẻm Nhà đón khách?', a: 'Hẻm Nhà dự kiến đón khách vào tháng 12/2026. Bạn có thể liên hệ 0912254657 hoặc đăng ký Early Bird để giữ chỗ.' },
+    { q: 'Khi nào Hẻm Nhà đón khách?', a: 'Hẻm Nhà dự kiến đón khách vào 20/12/2026. Bạn có thể liên hệ 0912254657 hoặc đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) để giữ chỗ.' },
     { q: 'Không lưu trú có vào cafe được không?', a: 'Có. Quando Quando Cafe đón cả khách không lưu trú, có bàn làm việc chung, wifi, góc sách và đĩa than.' },
   ],
-  cta: { title: 'Đặt phòng hoặc giữ chỗ Early Bird', text: 'Đặt qua form trên site, gọi hoặc nhắn Zalo 0912254657. Hẻm Nhà xác nhận đặt phòng trong 2–4 giờ và chưa thu phí cho đến khi xác nhận. Hẻm Nhà dự kiến mở cửa tháng 12/2026; bạn có thể đăng ký Early Bird để giữ chỗ.', book: 'Kiểm tra phòng trống và đặt chỗ', earlyBird: 'Đăng ký Early Bird', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
+  cta: { title: 'Đặt phòng hoặc giữ chỗ Early Bird', text: 'Đặt qua form trên site, gọi hoặc nhắn Zalo 0912254657. Hẻm Nhà xác nhận đặt phòng trong 2–4 giờ và chưa thu phí cho đến khi xác nhận. Hẻm Nhà dự kiến mở cửa 20/12/2026; bạn có thể đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) để giữ chỗ.', book: 'Kiểm tra phòng trống và đặt chỗ', earlyBird: 'Đăng ký Early Bird', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
   labels: { home: 'Trang chủ', mapText: 'Mở trong Google Maps', related: 'Xem thêm' },
 };
 
@@ -106,7 +106,7 @@ const studioVi: LandingContent = {
   breadcrumb: 'Studio thuê tháng Quận 7',
   h1: 'Studio thuê tháng ở Tân Thuận, Quận 7',
   intro: [
-    'Hẻm Nhà Living có hai dòng studio trong ngôi nhà 5 tầng ở Tân Thuận: Hẻm Living đầy đủ nội thất ở tầng 2, thuê tuần, tháng hoặc năm; và Hẻm DIY ở tầng trệt, thuê theo năm, bạn tự bài trí. Nhà có Quando Quando Cafe và rooftop. Hẻm Nhà dự kiến mở cửa tháng 12/2026.',
+    'Hẻm Nhà Living có hai dòng studio trong ngôi nhà 5 tầng ở Tân Thuận: Hẻm Living đầy đủ nội thất ở tầng 2, thuê tuần, tháng hoặc năm; và Hẻm DIY ở tầng trệt, thuê theo năm, bạn tự bài trí. Nhà có Quando Quando Cafe và rooftop. Hẻm Nhà dự kiến mở cửa 20/12/2026.',
     'Trang này giải thích vì sao thuê ở đây và giá gồm những gì. Bảng phòng đầy đủ nằm ở trang bảng phòng thuê tuần, tháng, năm.',
   ],
   sections: [
@@ -157,7 +157,7 @@ const studioVi: LandingContent = {
     { q: 'Hẻm Nhà có xuất hóa đơn không?', a: 'Có, Hẻm Nhà xuất hóa đơn HKD theo yêu cầu.' },
     { q: 'Có giờ giới nghiêm không?', a: 'Không. Bạn ra vào 24/7. Giờ yên tĩnh là 22:00–07:00.' },
   ],
-  cta: { title: 'Xem phòng và nhận bảng giá', text: 'Liên hệ 0912254657 hoặc hii.hemnhaliving@gmail.com để nhận bảng giá và xác nhận điều kiện thuê. Hẻm Nhà dự kiến mở cửa tháng 12/2026 và xác nhận trong 2–4 giờ.', book: 'Kiểm tra phòng trống và đặt chỗ', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
+  cta: { title: 'Xem phòng và nhận bảng giá', text: 'Liên hệ 0912254657 hoặc hii.hemnhaliving@gmail.com để nhận bảng giá và xác nhận điều kiện thuê. Hẻm Nhà dự kiến mở cửa 20/12/2026 và xác nhận trong 2–4 giờ.', book: 'Kiểm tra phòng trống và đặt chỗ', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
   labels: { home: 'Trang chủ', mapText: 'Mở trong Google Maps', related: 'Xem thêm' },
 };
 
@@ -168,7 +168,7 @@ const shortStayEn: LandingContent = {
   h1: 'A short stay in District 7 — Tan Thuan, not downtown',
   intro: [
     'Hẻm Nhà Living is a five-storey house at 19/8A Tan Thuan Tay, Tan Thuan, District 7. It is a boutique homestay with four named rooms — not a hotel tower and not a hostel dorm.',
-    'Planned opening: December 2026.',
+    'Planned opening: 20 Dec 2026 (expected).',
   ],
   sections: [
     { id: 'is-d7-good', h2: 'Is District 7 a good place to stay in Ho Chi Minh City?', paragraphs: [
@@ -207,11 +207,11 @@ const shortStayEn: LandingContent = {
     { q: 'What are check-in and check-out times?', a: 'Check-in is from 14:00 and check-out is before 12:00. Early check-in on request if the room is ready.' },
     { q: 'What is the cancellation and deposit policy?', a: 'Free cancellation at least 48 hours before check-in. Short-stay homestays require a 50% deposit.' },
     { q: 'Is there a curfew?', a: 'No. You have 24/7 access with a smart lock. Quiet hours are 22:00–07:00.' },
-    { q: 'When does the house open?', a: 'Hẻm Nhà Living plans to open in December 2026. Contact +84 912 254 657 or hii.hemnhaliving@gmail.com.' },
+    { q: 'When does the house open?', a: 'Hẻm Nhà Living plans to open on 20 Dec 2026 (expected). Contact +84 912 254 657 or hii.hemnhaliving@gmail.com.' },
     { q: 'Can I visit the cafe if I am not staying overnight?', a: 'Yes. Quando Quando Cafe is open to non-guests.' },
     { q: 'How do I get there from Tan Son Nhat Airport?', a: 'The airport is about 12.4 km from the house by road. Typical options are a ride-hailing car or a taxi; travel time and fares vary and are not published here. Airport pickup has not been confirmed, so please do not assume it is included — message us to ask.' },
   ],
-  cta: { title: 'Reserve a room or join Early Bird', text: 'Message Zalo/WhatsApp +84 912 254 657, email hii.hemnhaliving@gmail.com, or use the booking form. The house opens in December 2026, confirmation takes 2–4 hours and nothing is charged until confirmed. You can also join Early Bird. Staying longer than a few nights? Ask about a weekly studio.', book: 'Check availability and reserve', earlyBird: 'Join Early Bird', phone: 'Call / Zalo +84 912 254 657', email: 'hii.hemnhaliving@gmail.com' },
+  cta: { title: 'Reserve a room or join Early Bird', text: 'Message Zalo/WhatsApp +84 912 254 657, email hii.hemnhaliving@gmail.com, or use the booking form. The house is expected to open on 20 Dec 2026, confirmation takes 2–4 hours and nothing is charged until confirmed. You can also join Early Bird before the opening date (expected 20 Dec 2026). Staying longer than a few nights? Ask about a weekly studio.', book: 'Check availability and reserve', earlyBird: 'Join Early Bird', phone: 'Call / Zalo +84 912 254 657', email: 'hii.hemnhaliving@gmail.com' },
   labels: { home: 'Home', mapText: 'Open in Google Maps', related: 'More' },
 };
 
@@ -220,7 +220,7 @@ const phuMyHungVi: LandingContent = {
   h1: 'Homestay gần Phú Mỹ Hưng — 4,1 km từ khu Tôn Dật Tiên',
   intro: [
     'Hẻm Nhà Living nằm ở Tân Thuận, Quận 7, không nằm trong Phú Mỹ Hưng. Khoảng cách tới khu Tôn Dật Tiên khoảng 4,1 km, Crescent Mall khoảng 3,8 km theo đường đi. Nhà 5 tầng với bốn phòng homestay Sớm Mai, Mơ Trưa, Hoàng Hôn và Đêm Sao.',
-    'Hẻm Nhà dự kiến đón khách từ tháng 12/2026. Đăng ký Early Bird để giữ chỗ hoặc liên hệ 0912254657.',
+    'Hẻm Nhà dự kiến đón khách từ 20/12/2026. Đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) để giữ chỗ hoặc liên hệ 0912254657.',
   ],
   sections: [
     { id: 'khoang-cach', h2: 'Khoảng cách từ Hẻm Nhà tới Phú Mỹ Hưng và các điểm lân cận', paragraphs: [
@@ -253,10 +253,10 @@ const phuMyHungVi: LandingContent = {
     { q: 'Check-in, check-out lúc mấy giờ?', a: 'Check-in từ 14:00 và check-out trước 12:00.' },
     { q: 'Có hủy miễn phí không? Cọc bao nhiêu?', a: 'Hủy miễn phí trước giờ nhận phòng ít nhất 48 giờ. Homestay ngắn ngày đặt cọc 50%.' },
     { q: 'Có chỗ gửi xe không?', a: 'Xe máy và ô tô gửi ở ngoài hẻm, đi bộ vào nhà.' },
-    { q: 'Khi nào Hẻm Nhà đón khách?', a: 'Hẻm Nhà dự kiến đón khách vào tháng 12/2026. Đăng ký Early Bird hoặc liên hệ 0912254657.' },
+    { q: 'Khi nào Hẻm Nhà đón khách?', a: 'Hẻm Nhà dự kiến đón khách vào 20/12/2026. Đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) hoặc liên hệ 0912254657.' },
     { q: 'Có mang thú cưng được không?', a: 'Được. Thú cưng được mang theo.' },
   ],
-  cta: { title: 'Đặt phòng hoặc giữ chỗ Early Bird', text: 'Đặt qua form trên site, gọi hoặc nhắn Zalo 0912254657. Hẻm Nhà xác nhận đặt phòng trong 2–4 giờ và chưa thu phí cho đến khi xác nhận. Hẻm Nhà dự kiến mở cửa tháng 12/2026; bạn có thể đăng ký Early Bird để giữ chỗ.', book: 'Kiểm tra phòng trống và đặt chỗ', earlyBird: 'Đăng ký Early Bird', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
+  cta: { title: 'Đặt phòng hoặc giữ chỗ Early Bird', text: 'Đặt qua form trên site, gọi hoặc nhắn Zalo 0912254657. Hẻm Nhà xác nhận đặt phòng trong 2–4 giờ và chưa thu phí cho đến khi xác nhận. Hẻm Nhà dự kiến mở cửa 20/12/2026; bạn có thể đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) để giữ chỗ.', book: 'Kiểm tra phòng trống và đặt chỗ', earlyBird: 'Đăng ký Early Bird', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
   labels: { home: 'Trang chủ', mapText: 'Mở trong Google Maps', related: 'Xem thêm' },
 };
 
@@ -265,7 +265,7 @@ const seccVi: LandingContent = {
   h1: 'Chỗ ở gần SECC — cách 3,8 km tại Tân Thuận, Quận 7',
   intro: [
     'Hẻm Nhà Living là ngôi nhà 5 tầng ở Tân Thuận, Quận 7, cách SECC (Trung tâm Hội chợ Triển lãm Sài Gòn) khoảng 3,8 km theo đường đi. Nhà có bốn phòng homestay Sớm Mai, Mơ Trưa, Hoàng Hôn và Đêm Sao, Quando Quando Cafe và rooftop.',
-    'Nếu bạn đang tham dự sự kiện hoặc triển lãm tại SECC và cần chỗ nghỉ 1–3 đêm, Hẻm Nhà là một lựa chọn trong Quận 7. Dự kiến đón khách từ tháng 12/2026.',
+    'Nếu bạn đang tham dự sự kiện hoặc triển lãm tại SECC và cần chỗ nghỉ 1–3 đêm, Hẻm Nhà là một lựa chọn trong Quận 7. Dự kiến đón khách từ 20/12/2026.',
   ],
   sections: [
     { id: 'khoang-cach', h2: 'Khoảng cách từ Hẻm Nhà tới SECC và các điểm lân cận', paragraphs: [
@@ -295,9 +295,9 @@ const seccVi: LandingContent = {
     { q: 'Check-in, check-out lúc mấy giờ?', a: 'Check-in từ 14:00 và check-out trước 12:00.' },
     { q: 'Có wifi và chỗ làm việc không?', a: 'Có. Quando Quando Cafe có wifi và bàn làm việc chung.' },
     { q: 'Hủy phòng thế nào? Cọc bao nhiêu?', a: 'Hủy miễn phí trước giờ nhận phòng ít nhất 48 giờ. Homestay ngắn ngày đặt cọc 50%.' },
-    { q: 'Khi nào Hẻm Nhà đón khách?', a: 'Hẻm Nhà dự kiến đón khách vào tháng 12/2026. Liên hệ 0912254657 hoặc đăng ký Early Bird.' },
+    { q: 'Khi nào Hẻm Nhà đón khách?', a: 'Hẻm Nhà dự kiến đón khách vào 20/12/2026. Liên hệ 0912254657 hoặc đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026).' },
   ],
-  cta: { title: 'Đặt phòng hoặc giữ chỗ Early Bird', text: 'Đặt qua form trên site, gọi hoặc nhắn Zalo 0912254657. Hẻm Nhà xác nhận đặt phòng trong 2–4 giờ và chưa thu phí cho đến khi xác nhận. Hẻm Nhà dự kiến mở cửa tháng 12/2026; bạn có thể đăng ký Early Bird để giữ chỗ.', book: 'Kiểm tra phòng trống và đặt chỗ', earlyBird: 'Đăng ký Early Bird', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
+  cta: { title: 'Đặt phòng hoặc giữ chỗ Early Bird', text: 'Đặt qua form trên site, gọi hoặc nhắn Zalo 0912254657. Hẻm Nhà xác nhận đặt phòng trong 2–4 giờ và chưa thu phí cho đến khi xác nhận. Hẻm Nhà dự kiến mở cửa 20/12/2026; bạn có thể đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) để giữ chỗ.', book: 'Kiểm tra phòng trống và đặt chỗ', earlyBird: 'Đăng ký Early Bird', phone: 'Gọi / Zalo 0912254657', email: 'hii.hemnhaliving@gmail.com' },
   labels: { home: 'Trang chủ', mapText: 'Mở trong Google Maps', related: 'Xem thêm' },
 };
 
@@ -319,7 +319,7 @@ const monthlyStudioEn: LandingContent = {
   h1: 'Monthly studio in District 7 — Tan Thuan, not a hotel tower',
   intro: [
     'Hẻm Nhà Living is a five-storey house at 19/8A Tan Thuan Tay, Tan Thuan, District 7. It has furnished Hẻm Living studios on floor 2 for weekly, monthly or annual stays, and unfurnished Hẻm DIY studios on the ground floor for annual leases. The house also has Quando Quando Cafe and a rooftop.',
-    'Planned opening: December 2026.',
+    'Planned opening: 20 Dec 2026 (expected).',
   ],
   sections: [
     { id: 'why', h2: 'Why rent here instead of a generic serviced apartment', bullets: [
@@ -357,9 +357,9 @@ const monthlyStudioEn: LandingContent = {
     { q: 'What is the deposit?', a: 'Long-term rentals (weekly, monthly or annual) have a deposit by agreement. Contact 0912254657 to confirm terms.' },
     { q: 'Where is the house?', a: '19/8A Tan Thuan Tay, Tan Thuan, District 7, Ho Chi Minh City. It is in Tan Thuan, not inside Phu My Hung.' },
     { q: 'Can Hẻm Nhà help with residence registration?', a: 'Yes. Hẻm Nhà can help foreign guests with temporary residence registration (tạm trú).' },
-    { q: 'When does the house open?', a: 'Hẻm Nhà Living plans to open in December 2026. Contact +84 912 254 657 or hii.hemnhaliving@gmail.com.' },
+    { q: 'When does the house open?', a: 'Hẻm Nhà Living plans to open on 20 Dec 2026 (expected). Contact +84 912 254 657 or hii.hemnhaliving@gmail.com.' },
   ],
-  cta: { title: 'Get studio rates and availability', text: 'Message Zalo/WhatsApp +84 912 254 657, email hii.hemnhaliving@gmail.com, or use the booking form. Confirmation takes 2–4 hours and nothing is charged until confirmed. The house opens in December 2026.', book: 'Check availability and reserve', phone: 'Call / Zalo +84 912 254 657', email: 'hii.hemnhaliving@gmail.com' },
+  cta: { title: 'Get studio rates and availability', text: 'Message Zalo/WhatsApp +84 912 254 657, email hii.hemnhaliving@gmail.com, or use the booking form. Confirmation takes 2–4 hours and nothing is charged until confirmed. The house is expected to open on 20 Dec 2026.', book: 'Check availability and reserve', phone: 'Call / Zalo +84 912 254 657', email: 'hii.hemnhaliving@gmail.com' },
   labels: { home: 'Home', mapText: 'Open in Google Maps', related: 'More' },
 };
 

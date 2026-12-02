@@ -246,11 +246,11 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
                     <div className="leading-relaxed">
                       {language === 'vi' ? (
                         <>
-                          <strong className="text-[#2f5244] font-semibold">Đang giai đoạn ươm mầm:</strong> Hẻm Nhà Living dự kiến hoàn thiện và đón khách từ <strong>Tháng 12/2026</strong>. Mọi đăng ký đặt chỗ thời gian này đều được áp dụng gói <strong>ưu đãi Early Bird độc quyền</strong>!
+                          <strong className="text-[#2f5244] font-semibold">Đang giai đoạn ươm mầm:</strong> Hẻm Nhà Living dự kiến hoàn thiện và đón khách từ <strong>20/12/2026</strong>. Mọi đăng ký đặt chỗ trước ngày khai trương (dự kiến 20/12/2026) đều được áp dụng gói <strong>ưu đãi Early Bird độc quyền</strong>!
                         </>
                       ) : (
                         <>
-                          <strong className="text-[#2f5244] font-semibold">Currently blooming:</strong> Hẻm Nhà Living is scheduled to welcome guests from <strong>December 2026</strong>. All bookings made now qualify for our <strong>exclusive Early Bird package</strong>!
+                          <strong className="text-[#2f5244] font-semibold">Currently blooming:</strong> Hẻm Nhà Living is scheduled to welcome guests from <strong>20 Dec 2026 (expected)</strong>. Bookings made before the opening date (expected 20 Dec 2026) qualify for our <strong>exclusive Early Bird package</strong>!
                         </>
                       )}
                     </div>

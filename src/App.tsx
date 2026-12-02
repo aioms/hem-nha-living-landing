@@ -25,6 +25,7 @@ import { updateHead } from './seo/metadata';
 import FaqPage from './components/FaqPage';
 import RoomPage from './components/RoomPage';
 import LandingPage from './components/LandingPage';
+import { trackEvent } from './analytics';
 
 export default function App({ initialPath = '/' }: { initialPath?: string }) {
   const { language } = useLanguage();
@@ -88,6 +89,7 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
   };
 
   const openBooking = (room?: Room) => {
+    trackEvent('booking_cta_click');
     setSelectedRoom(room || null);
     setBookingOpen(true);
   };

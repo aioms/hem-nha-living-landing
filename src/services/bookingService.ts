@@ -161,7 +161,7 @@ export function formatEarlyBirdStayOption(key: string, language: string = 'vi'):
 export function formatEarlyBirdExpectedDate(key: string, language: string = 'vi'): string {
   switch (key) {
     case 'early_december':
-      return language === 'vi' ? 'Đầu tháng 12/2026 (Khai trương)' : 'Early December 2026';
+      return language === 'vi' ? 'Đầu tháng 12/2026' : 'Early December 2026';
     case 'mid_december':
       return language === 'vi' ? 'Giữa tháng 12/2026' : 'Mid December 2026';
     case 'festive_season':

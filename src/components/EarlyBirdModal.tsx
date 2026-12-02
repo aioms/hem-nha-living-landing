@@ -9,6 +9,7 @@ import {
   EARLY_BIRD_DEFAULT_EXPECTED_DATE,
   EARLY_BIRD_EXPECTED_DATE_OPTIONS,
 } from '../config/booking';
+import { trackEvent } from '../analytics';
 
 interface EarlyBirdModalProps {
   isOpen: boolean;
@@ -77,10 +78,12 @@ export default function EarlyBirdModal({ isOpen, onClose, formUrl }: EarlyBirdMo
       });
 
       setSubmitted(true);
+      trackEvent('generate_lead', { method: 'early_bird' });
     } catch (err: any) {
       console.error('Error submitting early bird:', err);
       // Vẫn hiển thị hoàn tất vì đã lưu dự phòng vào localStorage
       setSubmitted(true);
+      trackEvent('generate_lead', { method: 'early_bird' });
     } finally {
       setIsSubmitting(false);
     }

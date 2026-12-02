@@ -121,6 +121,18 @@ export default function ContactSection({ onBookingOpen }: ContactSectionProps) {
                   <span>Instagram</span>
                 </a>
                 <a
+                  href="https://www.tiktok.com/@hemnhaliving"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-nagi-pill border border-nagi-muted/30 text-nagi-parchment font-sans text-xs hover:border-nagi-goldLight hover:text-nagi-goldLight hover:bg-nagi-muted/10 transition-all duration-200"
+                  aria-label="Hẻm Nhà Living on TikTok"
+                >
+                  <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.67 2.58-4.8 1.62-1.25 3.8-1.77 5.9-1.32.47.1.94.26 1.38.47.04 1.48.02 2.96 0 4.44-.67-.21-1.37-.32-2.08-.25-1.17.16-2.2.92-2.76 1.96-.41.78-.49 1.7-.32 2.55.3 1.45 1.45 2.58 2.93 2.79 1.16.16 2.28-.32 3.02-1.17.41-.47.66-1.07.73-1.7.06-1.47.03-2.94.03-4.41.01-4.35.02-8.7.02-13.05z"/>
+                  </svg>
+                  <span>TikTok</span>
+                </a>
+                <a
                   href="https://maps.app.goo.gl/AoTNEA5Tfnqa4qhK8"
                   target="_blank"
                   rel="noopener noreferrer"

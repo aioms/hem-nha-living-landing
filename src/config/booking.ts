@@ -1,11 +1,11 @@
 /** Earliest calendar date guests may check in or start a monthly stay (YYYY-MM-DD). */
-export const OPENING_DATE = '2026-12-15';
+export const OPENING_DATE = '2026-12-20';
 
-const DAY_AFTER_OPENING = '2026-12-16';
+const DAY_AFTER_OPENING = '2026-12-21';
 
 export const OPENING_DATE_ERROR = {
-  vi: 'Hẻm Nhà nhận khách từ 15/12/2026.',
-  en: 'We welcome guests from 15 Dec 2026.',
+  vi: 'Hẻm Nhà nhận khách từ 20/12/2026.',
+  en: 'We welcome guests from 20 Dec 2026.',
 } as const;
 
 /** Expected-arrival dropdown values allowed on or after opening (excludes early December). */

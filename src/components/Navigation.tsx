@@ -389,6 +389,15 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
             </a>
             <span className="text-nagi-muted/40">•</span>
             <a
+              href="https://www.tiktok.com/@hemnhaliving"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-nagi-muted hover:text-nagi-goldLight transition-colors"
+            >
+              TikTok
+            </a>
+            <span className="text-nagi-muted/40">•</span>
+            <a
               href="https://maps.app.goo.gl/AoTNEA5Tfnqa4qhK8"
               target="_blank"
               rel="noopener noreferrer"

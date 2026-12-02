@@ -270,7 +270,7 @@ function testBookingSubmission() {
         fullName: 'Trần Thị Test (Booking)',
         phone: '0918889999',
         email: 'test.booking@gmail.com',
-        checkIn: '2026-12-15',
+        checkIn: '2026-12-20',
         checkOut: '2026-12-18 (3 đêm)',
         guests: 2,
         roomType: 'Sớm Mai (P.101)',

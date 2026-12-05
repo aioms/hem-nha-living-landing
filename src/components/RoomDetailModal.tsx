@@ -33,7 +33,7 @@ export default function RoomDetailModal({ room: rawRoom, isOpen, onClose, onBook
   const room = getLocalizedRoom(rawRoom, language) || rawRoom;
   const theme = getRoomTheme(room);
   const isNight = room.momentKey === 'night';
-  const badgeLabel = room.momentTime || room.leaseTerm || (room.category === 'diy' ? (language === 'vi' ? 'Tầng trệt · Thuê năm' : 'Ground Floor · Annual') : (language === 'vi' ? 'Linh hoạt Tuần/Tháng' : 'Flexible Weekly/Monthly'));
+  const badgeLabel = room.momentTime || room.leaseTerm || (room.category === 'diy' ? (language === 'vi' ? 'Tầng trệt · Hợp đồng 6–12 tháng' : 'Ground Floor · 6–12 month contract') : (language === 'vi' ? 'Linh hoạt Tuần/Tháng' : 'Flexible Weekly/Monthly'));
 
   return (
     <div
@@ -296,7 +296,7 @@ export default function RoomDetailModal({ room: rawRoom, isOpen, onClose, onBook
                   <div>
                     <div className="font-sans text-[0.65rem] uppercase tracking-wider opacity-60">
                       {room.category === 'diy'
-                        ? (language === 'vi' ? 'Thuê năm (trả tháng)' : 'Annual lease (monthly)')
+                        ? (language === 'vi' ? 'Hợp đồng 6–12 tháng (trả theo tháng)' : '6–12 month contract (monthly payments)')
                         : (language === 'vi' ? 'Thuê tháng' : 'Monthly lease')}
                     </div>
                     <div className="font-serif text-2xl font-bold" style={{ color: theme.accentColor }}>
@@ -340,7 +340,7 @@ export default function RoomDetailModal({ room: rawRoom, isOpen, onClose, onBook
               }}
             >
               {room.category === 'diy'
-                ? (language === 'vi' ? 'Hỏi thuê dài hạn' : 'Inquire Annual Lease')
+                ? (language === 'vi' ? 'Hỏi thuê dài hạn' : 'Inquire about a long-term stay')
                 : (room.category === 'living'
                   ? (language === 'vi' ? 'Nhận giá thuê ưu đãi' : 'Get Special Rates')
                   : t.roomDetailModal.bookThisRoomBtn)}

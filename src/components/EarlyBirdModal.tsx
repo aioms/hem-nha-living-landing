@@ -235,7 +235,7 @@ export default function EarlyBirdModal({ isOpen, onClose, formUrl }: EarlyBirdMo
                   {[
                     { id: 'homestay', label: t.earlyBird.modal.stayTypeHomestay, desc: language === 'vi' ? '4 Khoảnh khắc' : '4 Moments' },
                     { id: 'living', label: t.earlyBird.modal.stayTypeMonthly, desc: language === 'vi' ? 'Hẻm Living' : 'Living Studios' },
-                    { id: 'diy', label: language === 'vi' ? 'Thuê năm tự do decor' : 'Annual DIY Studio', desc: language === 'vi' ? 'Hẻm DIY Tầng trệt' : 'Ground Floor Canvas' },
+                    { id: 'diy', label: language === 'vi' ? 'Hẻm DIY — hợp đồng 6–12 tháng, tự decor' : 'DIY studio, 6–12 month contract', desc: language === 'vi' ? 'Hẻm DIY Tầng trệt' : 'Ground Floor Canvas' },
                   ].map((item) => (
                     <label
                       key={item.id}

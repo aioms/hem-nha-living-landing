@@ -97,7 +97,7 @@ export function getRouteOg(route: Route | undefined, language: Language): { imag
   if (route.view === 'diy-living') {
     return {
       image: `${ORIGIN}/assets/og/og-thue-thang.jpg`,
-      alt: language === 'vi' ? 'Studio Hẻm DIY & Living — Bảng phòng thuê tuần, tháng, năm tại Quận 7' : 'Hẻm DIY & Living studios — Weekly, monthly and annual rooms in District 7',
+      alt: language === 'vi' ? 'Studio Hẻm DIY & Living — Bảng phòng thuê tuần, tháng và dài hạn tại Quận 7' : 'Hẻm DIY & Living studios — Weekly, monthly and long-term rooms in District 7',
     };
   }
   if (route.view === 'cafe') {
@@ -252,7 +252,7 @@ export function structuredData(route: Route, language: Language) {
   ];
 
   const graph: Record<string, unknown>[] = [
-    { '@type': 'LodgingBusiness', '@id': businessId, name: 'Hẻm Nhà Living', url: ORIGIN + '/', logo: ORIGIN + '/assets/branding/logo.jpeg', image: businessPhotos, description: language === 'vi' ? 'Homestay, studio thuê tuần/tháng/năm, Quando Quando Cafe và rooftop tại Quận 7, TP.HCM. Dự kiến đón khách 20/12/2026.' : 'Homestay, weekly/monthly/annual studios, Quando Quando Cafe and rooftop in District 7, Ho Chi Minh City. Planned opening: 20 Dec 2026 (expected).', telephone: '+84912254657', email: 'hii.hemnhaliving@gmail.com', address, geo: { '@type': 'GeoCoordinates', latitude: 10.7483367, longitude: 106.7266712 }, hasMap: 'https://maps.app.goo.gl/AoTNEA5Tfnqa4qhK8', sameAs: ['https://www.facebook.com/profile.php?id=61594197129289', 'https://www.instagram.com/hemnhaliving/', 'https://www.tiktok.com/@hemnhaliving'], checkinTime: '14:00', checkoutTime: '12:00', amenityFeature: ['Quando Quando Cafe', 'Rooftop', 'Bida / Billiards', 'Bi lắc / Foosball', 'Wifi', 'Giặt sấy / Self-service laundry'].map(name => ({ '@type': 'LocationFeatureSpecification', name, value: true })) },
+    { '@type': 'LodgingBusiness', '@id': businessId, name: 'Hẻm Nhà Living', url: ORIGIN + '/', logo: ORIGIN + '/assets/branding/logo.jpeg', image: businessPhotos, description: language === 'vi' ? 'Homestay, studio thuê tuần/tháng và hợp đồng dài hạn 6–12 tháng, Quando Quando Cafe và rooftop tại Quận 7, TP.HCM. Dự kiến đón khách 20/12/2026.' : 'Homestay, weekly or monthly studios and 6–12 month contracts, Quando Quando Cafe and rooftop in District 7, Ho Chi Minh City. Planned opening: 20 Dec 2026 (expected).', telephone: '+84912254657', email: 'hii.hemnhaliving@gmail.com', address, geo: { '@type': 'GeoCoordinates', latitude: 10.7483367, longitude: 106.7266712 }, hasMap: 'https://maps.app.goo.gl/AoTNEA5Tfnqa4qhK8', sameAs: ['https://www.facebook.com/profile.php?id=61594197129289', 'https://www.instagram.com/hemnhaliving/', 'https://www.tiktok.com/@hemnhaliving'], checkinTime: '14:00', checkoutTime: '12:00', amenityFeature: ['Quando Quando Cafe', 'Rooftop', 'Bida / Billiards', 'Bi lắc / Foosball', 'Wifi', 'Giặt sấy / Self-service laundry'].map(name => ({ '@type': 'LocationFeatureSpecification', name, value: true })) },
     { '@type': 'WebSite', '@id': ORIGIN + '/#website', url: ORIGIN + '/', name: 'Hẻm Nhà Living', publisher: { '@id': businessId }, inLanguage: ['vi', 'en'] },
     {
       '@type': 'WebPage',

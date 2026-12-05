@@ -136,14 +136,14 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     floor: 'Ground Floor — Private garden patio & entrance',
     bedType: '1 Flexible Queen Sofabed',
     capacity: '1–2 adults',
-    leaseTerm: 'Yearly Lease · Raw Canvas Studio',
+    leaseTerm: '6–12 month contract · Raw Canvas Studio',
     amenities: [
       'Private landscaped terrace sheltered by a wooden pergola.',
       'Expansive bi-fold windows welcoming natural breezes and daylight.',
       'Comfortable multi-functional sofabed daybed.',
       'Standard kitchen counter & energy-efficient Inverter refrigerator.',
       'Complete freedom to furnish, repaint, and arrange your own decor.',
-      'High-speed dedicated Wi-Fi included.',
+      'Fibre wifi, bundled in the combo fee (amount not yet finalized).',
       'Smart self-service automated laundry in the building.',
       'Exclusive resident privileges at Quando Quando Cafe.',
       'Open access to the scenic rooftop terrace.',
@@ -160,12 +160,12 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     floor: 'Ground Floor — Garden greenery & bay window lounge',
     bedType: '1 Natural Wood Queen Bed',
     capacity: '2 adults',
-    leaseTerm: 'Yearly Lease · Raw Canvas Studio',
+    leaseTerm: '6–12 month contract · Raw Canvas Studio',
     amenities: [
       'Deep bay window bench integrated with garden viewing ledge.',
       'Solid wood double bed with comfortable spring mattress.',
       'Permission to mount shelves, hang artwork, and personalize.',
-      'High-speed dedicated Wi-Fi included.',
+      'Fibre wifi, bundled in the combo fee (amount not yet finalized).',
       'Smart self-service automated laundry in the building.',
       'Exclusive resident privileges at Quando Quando Cafe.',
       'Open access to the scenic rooftop terrace.',
@@ -173,16 +173,16 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     features: {
       highlight: 'Botanical bay window looking out onto lush garden & refined olive tone',
       atmosphere: 'Peaceful, close to nature, inspiring mindful slow living',
-      suitableFor: 'Long-term residents (1+ years), remote specialists, book lovers',
+      suitableFor: 'Long-term residents (6–12 month contract), remote specialists, book lovers',
     },
   },
   'hem-minimal': {
     concept: 'Pure Minimalism · Natural Pallet Platform · Sunlit Balcony',
-    story: 'Channeling clean minimalist serenity, this studio strips away visual clutter to make room for mental stillness. Organic textures, gentle morning daylight, and warm neutral tones create a versatile retreat, perfect for lingering from a few weeks to a full year.',
+    story: 'Channeling clean minimalist serenity, this studio strips away visual clutter to make room for mental stillness. Organic textures, gentle morning daylight, and warm neutral tones create a versatile retreat, perfect for lingering from a few weeks to a few months.',
     floor: '2nd Floor — Minimalist essentials & balcony',
     bedType: '1 Flexible Queen Sofabed',
     capacity: '1–2 adults',
-    leaseTerm: 'Flexible: Weekly · Monthly · Annual',
+    leaseTerm: 'Flexible: Weekly or Monthly',
     amenities: [
       'Versatile sofabed with plush cushioning on rustic timber platform.',
       'Streamlined kitchenette thoughtfully integrated with full functionality.',
@@ -202,7 +202,7 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     floor: '2nd Floor — Refined & tranquil living',
     bedType: '1 Stepped Timber Platform Bed (1.8m × 2.0m)',
     capacity: '2 adults',
-    leaseTerm: 'Flexible: Weekly · Monthly · Annual',
+    leaseTerm: 'Flexible: Weekly or Monthly',
     amenities: [
       'Stepped timber platform bed with discreet built-in underbed storage.',
       'Slatted timber screen separating the bedroom and balcony elegantly.',
@@ -222,7 +222,7 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     floor: '2nd Floor — Modern & adaptable rhythm',
     bedType: '1 Platform King Bed with Privacy Slats',
     capacity: '2 adults',
-    leaseTerm: 'Flexible: Weekly · Monthly · Annual',
+    leaseTerm: 'Flexible: Weekly or Monthly',
     amenities: [
       'Ergonomic curved wooden desk beside sun-catching glass block wall.',
       'Quiet stepped bed platform tucked behind natural cane privacy screens.',
@@ -241,7 +241,7 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     floor: '2nd Floor — Peaceful, sunlit living',
     bedType: '1 Stepped White Platform Bed (1.6m × 2.0m)',
     capacity: '2 adults',
-    leaseTerm: 'Flexible: Weekly · Monthly · Annual',
+    leaseTerm: 'Flexible: Weekly or Monthly',
     amenities: [
       'Stepped architectural platform bed delineating the room zones.',
       'Convenient hidden pull-out storage drawers beneath the bed.',
@@ -252,7 +252,7 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
     features: {
       highlight: 'Crisp white stepped platform opening directly to a sunlit green balcony',
       atmosphere: 'Luminous, refreshing, charged with positive morning vitality',
-      suitableFor: 'Weekly guests and long-term residents seeking light-filled serenity',
+      suitableFor: 'Guests staying by the week or month, seeking light-filled serenity',
     },
   },
 };

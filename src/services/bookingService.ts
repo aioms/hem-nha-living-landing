@@ -149,7 +149,7 @@ export function formatEarlyBirdStayOption(key: string, language: string = 'vi'):
     case 'living':
       return language === 'vi' ? 'Hẻm Living (Theo tháng)' : 'Hẻm Living (Monthly)';
     case 'diy':
-      return language === 'vi' ? 'Thuê năm tự do decor (Hẻm DIY Tầng trệt)' : 'Annual Canvas (Ground Floor DIY)';
+      return language === 'vi' ? 'Hẻm DIY tầng trệt — hợp đồng 6–12 tháng, tự decor' : 'DIY Canvas (Ground Floor, 6–12 month contract)';
     default:
       return key;
   }

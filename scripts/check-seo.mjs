@@ -15,8 +15,8 @@ const htmlFile = pathname => pathname === '/' ? 'dist/index.html' : path.join('d
 const normalize = text => text.replace(/\s+/g, ' ').trim();
 const obsoleteTerms = /30%|(?:100%[^.]{0,45}(?:deposit|room charge)|(?:cọc|thanh toán)[^.]{0,45}100%)|72\s*(?:giờ|hours?|h\b)|7\s*(?:ngày|days?)|(?:8500000|2690000|7900000)|(?:8[.,]500[.,]000|2[.,]690[.,]000|7[.,]900[.,]000)|(?:8[.,]5|2[.,]69|7[.,]9)\s*(?:M|triệu)|(?:tầng|floor|floors)\s*2\s*[–-]\s*4/i;
 const approved = {
-  vi: { cancellation: 'Hủy miễn phí trước giờ nhận phòng ít nhất 48 giờ.', deposit: 'Homestay ngắn ngày đặt cọc 50%. Thuê dài hạn (studio theo tuần, tháng hoặc năm) đặt cọc theo thỏa thuận.' },
-  en: { cancellation: 'Free cancellation up to 48 hours before check-in.', deposit: 'Short-stay homestays require a 50% deposit. Long-term studio rentals (weekly, monthly or annual) have a deposit by agreement.' },
+  vi: { cancellation: 'Hủy miễn phí trước giờ nhận phòng ít nhất 48 giờ.', deposit: 'Homestay ngắn ngày đặt cọc 50%. Studio thuê tuần, tháng hoặc hợp đồng dài hạn 6–12 tháng đặt cọc theo thỏa thuận.' },
+  en: { cancellation: 'Free cancellation up to 48 hours before check-in.', deposit: 'Short-stay homestays require a 50% deposit. Weekly, monthly or 6–12 month studio contracts have a deposit by agreement.' },
 };
 for (const url of urls) {
   const pathname = new URL(url).pathname;

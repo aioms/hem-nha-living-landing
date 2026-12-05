@@ -248,7 +248,7 @@ export function DiyLivingCard({ room: rawRoom, index, onSelect, onDetail, fullDe
                   className="font-sans text-[0.65rem] uppercase tracking-wider opacity-60 mb-0.5"
                   style={{ color: theme.mutedColor }}
                 >
-                  {language === 'vi' ? 'Hợp đồng năm (thanh toán tháng)' : 'Annual lease (monthly rate)'}
+                  {language === 'vi' ? 'Hợp đồng 6–12 tháng (thanh toán theo tháng)' : '6–12 month contract (monthly payments)'}
                 </div>
                 <div className="font-serif text-xl md:text-2xl font-bold" style={{ color: theme.accentColor }}>
                   {room.monthlyPriceDisplay || formatPriceCompact(room.monthlyPrice || 0)}
@@ -405,7 +405,7 @@ export default function DiyLivingPage({
             </div>
           </div>
 
-          {/* Quick All-Inclusive Benefits Bar */}
+          {/* Shared amenities bar */}
           <div
             className={`mt-10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 transition-all duration-700 delay-300 ${
               headerInView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
@@ -457,7 +457,7 @@ export default function DiyLivingPage({
             >
               <span>🛠️ {t.diyLivingPage.filterDiy}</span>
               <span className="text-[0.65rem] opacity-80 uppercase tracking-wider bg-black/10 px-2 py-0.5 rounded-full">
-                {language === 'vi' ? 'Tầng trệt · Thuê năm' : 'Ground floor · Annual'}
+                {language === 'vi' ? 'Tầng trệt · Hợp đồng 6–12 tháng' : 'Ground floor · 6–12 month contract'}
               </span>
             </button>
             <button
@@ -473,7 +473,7 @@ export default function DiyLivingPage({
             >
               <span>🛋️ {t.diyLivingPage.filterLiving}</span>
               <span className="text-[0.65rem] opacity-80 uppercase tracking-wider bg-black/10 px-2 py-0.5 rounded-full">
-                {language === 'vi' ? 'Linh hoạt Tuần/Tháng/Năm' : 'Weekly/Monthly/Annual'}
+                {language === 'vi' ? 'Linh hoạt tuần hoặc tháng' : 'Weekly or monthly'}
               </span>
             </button>
           </div>
@@ -492,7 +492,7 @@ export default function DiyLivingPage({
                   <span>·</span>
                   <span>{language === 'vi' ? 'Tầng trệt' : 'Ground Floor'}</span>
                   <span>·</span>
-                  <span>{language === 'vi' ? 'Thuê dài hạn theo năm' : 'Annual Lease'}</span>
+                  <span>{language === 'vi' ? 'Hợp đồng dài hạn 6–12 tháng' : '6–12 month contract'}</span>
                 </div>
                 <span className="font-sans text-xs font-semibold uppercase tracking-wider text-nagi-terracotta bg-white/70 px-3 py-1 rounded-full">
                   {language === 'vi' ? '2 Căn phòng độc bản' : '2 Raw Canvas Studios'}
@@ -506,8 +506,8 @@ export default function DiyLivingPage({
               </h2>
               <p className="font-serif text-sm md:text-base text-nagi-slate max-w-3xl leading-relaxed">
                 {language === 'vi'
-                  ? 'Được thiết kế dành riêng cho khách thuê dài hạn theo năm tại tầng trệt. Mỗi căn phòng sở hữu khoảng sân hiên / patio riêng biệt, bậu cửa sổ lớn đón trọn mảng xanh và gió trời. Tại đây, bạn hoàn toàn có thể tự tay trang trí, đóng kệ sách, sắp đặt nội thất và DIY không gian sống & làm việc theo đúng cá tính của mình.'
-                  : 'Designed specifically for annual residents on the ground floor. Each studio features a private terrace/patio and wide window ledges framing breezy greenery. Savor the freedom to furnish, build bookshelves, and style your space to reflect your unique creative aesthetic.'}
+                  ? 'Được thiết kế dành riêng cho khách thuê dài hạn — hợp đồng 6–12 tháng — tại tầng trệt. Mỗi căn phòng sở hữu khoảng sân hiên / patio riêng biệt, bậu cửa sổ lớn đón trọn mảng xanh và gió trời. Tại đây, bạn hoàn toàn có thể tự tay trang trí, đóng kệ sách, sắp đặt nội thất và DIY không gian sống & làm việc theo đúng cá tính của mình.'
+                  : 'Designed for long-term residents on a 6–12 month contract, on the ground floor. Each studio features a private terrace/patio and wide window ledges framing breezy greenery. Savor the freedom to furnish, build bookshelves, and style your space to reflect your unique creative aesthetic.'}
               </p>
             </div>
 
@@ -539,7 +539,7 @@ export default function DiyLivingPage({
                   <span>·</span>
                   <span>{language === 'vi' ? 'Tầng 2' : 'Floor 2'}</span>
                   <span>·</span>
-                  <span>{language === 'vi' ? 'Linh hoạt Tuần / Tháng / Năm' : 'Flexible Weekly / Monthly / Annual'}</span>
+                  <span>{language === 'vi' ? 'Linh hoạt tuần hoặc tháng' : 'Flexible weekly or monthly'}</span>
                 </div>
                 <span className="font-sans text-xs font-semibold uppercase tracking-wider text-amber-900 bg-white/70 px-3 py-1 rounded-full">
                   {language === 'vi' ? '4 Phong cách sống' : '4 Design Concepts'}
@@ -548,13 +548,13 @@ export default function DiyLivingPage({
 
               <h2 className="font-serif text-2xl md:text-3xl font-semibold text-nagi-cardEdge mb-2">
                 {language === 'vi'
-                  ? 'Hẻm Living — Phong cách đa dạng, linh hoạt và tiện nghi trọn gói'
+                  ? 'Hẻm Living — Phong cách đa dạng, linh hoạt, sẵn sàng dọn vào'
                   : 'Hẻm Living — Fully appointed studios for effortless boutique living'}
               </h2>
               <p className="font-serif text-sm md:text-base text-nagi-slate max-w-3xl leading-relaxed">
                 {language === 'vi'
-                  ? 'Các căn phòng Hẻm Living được hoàn thiện với nội thất thiết kế cao cấp, tích hợp ban công riêng ngập sáng, khu bếp tiện nghi và không gian làm việc công thái học. Đáp ứng trọn vẹn nhu cầu thuê linh hoạt theo tuần, tháng hoặc năm với chi phí trọn gói minh bạch, không phát sinh phụ phí.'
-                  : 'Furnished with warm boutique materials, sunlit private balconies, efficient kitchenettes, and ergonomic work nooks. Perfectly tailored for flexible stays by the week, month, or year with complete pricing clarity.'}
+                  ? 'Các căn phòng Hẻm Living được hoàn thiện với nội thất thiết kế cao cấp, tích hợp ban công riêng ngập sáng, khu bếp tiện nghi và không gian làm việc công thái học. Thuê linh hoạt theo tuần hoặc theo tháng. Điện và nước tính riêng theo lượng dùng; wifi, dọn rác và một số khoản khác được gộp vào phí combo — mức phí chưa chốt.'
+                  : 'Furnished with warm boutique materials, sunlit private balconies, efficient kitchenettes, and ergonomic work nooks. Rent by the week or by the month. Electricity and water are billed separately by usage; wifi, trash collection and some other services are bundled into a combo fee — the amount is not final yet.'}
               </p>
             </div>
 
@@ -581,12 +581,12 @@ export default function DiyLivingPage({
                 {language === 'vi' ? '01 · Chi phí minh bạch' : '01 · Transparent Pricing'}
               </div>
               <h3 className="font-serif text-lg font-semibold text-nagi-cardEdge mb-2">
-                {language === 'vi' ? 'Không chi phí ẩn' : 'No Hidden Surcharges'}
+                {language === 'vi' ? 'Chi phí được nói rõ' : 'Costs, clearly stated'}
               </h3>
               <p className="font-serif text-sm text-nagi-slate leading-relaxed">
                 {language === 'vi'
-                  ? 'Giá thuê bao gồm wifi riêng (điện nước tính phí theo thực tế). Đặc biệt, cung cấp dịch vụ giặt sấy và dọn dẹp với mức ưu đãi đặc quyền chỉ dành cho cư dân Hẻm Nhà.'
-                  : 'Rent includes high-speed fiber internet (utilities billed by actual government tariffs). Complimentary access to laundry machines and resident privileges at our cafe.'}
+                  ? 'Điện và nước tính riêng theo lượng dùng. Wifi, dọn rác và một số khoản khác được gộp vào phí combo — mức phí chưa chốt. Giặt sấy và dọn dẹp có mức ưu đãi cho cư dân Hẻm Nhà.'
+                  : 'Electricity and water are billed separately by usage. Wifi, trash collection and some other services are bundled into a combo fee — the amount is not final yet. Laundry and cleaning are available at resident rates.'}
               </p>
             </div>
 
@@ -595,7 +595,7 @@ export default function DiyLivingPage({
                 {language === 'vi' ? '02 · Hợp đồng linh hoạt' : '02 · Flexible Terms'}
               </div>
               <h3 className="font-serif text-lg font-semibold text-nagi-cardEdge mb-2">
-                {language === 'vi' ? 'Tuần · Tháng · Năm' : 'Weekly · Monthly · Annual'}
+                {language === 'vi' ? 'Tuần · Tháng, hoặc hợp đồng 6–12 tháng' : 'Weekly · Monthly, or a 6–12 month contract'}
               </h3>
               <p className="font-serif text-sm text-nagi-slate leading-relaxed">
                 {language === 'vi'

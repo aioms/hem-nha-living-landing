@@ -5,7 +5,7 @@ const additional = {
   vi: [
     { q: 'Hẻm Nhà Living ở đâu?', a: 'Hẻm Nhà Living ở 19/8A Tân Thuận Tây, Tân Thuận, Quận 7, TP. Hồ Chí Minh. Điện thoại / Zalo: 0912254657.' },
     { q: 'Khi nào Hẻm Nhà Living đón khách?', a: 'Hẻm Nhà Living dự kiến đón khách vào 20/12/2026. Bạn có thể đăng ký Early Bird trước ngày khai trương (dự kiến 20/12/2026) và liên hệ 0912254657 để xác nhận lịch lưu trú.' },
-    { q: 'Hẻm Nhà có những hình thức lưu trú nào?', a: 'Hẻm Nhà Moments có bốn phòng homestay: Sớm Mai, Mơ Trưa, Hoàng Hôn và Đêm Sao. Hẻm DIY ở tầng trệt dành cho thuê theo năm, tự bài trí không gian. Hẻm Living có studio đầy đủ nội thất ở tầng 2, thuê theo tuần, tháng hoặc năm.' },
+    { q: 'Hẻm Nhà có những hình thức lưu trú nào?', a: 'Hẻm Nhà Moments có bốn phòng homestay: Sớm Mai, Mơ Trưa, Hoàng Hôn và Đêm Sao. Hẻm DIY ở tầng trệt dành cho thuê dài hạn (hợp đồng 6–12 tháng), tự bài trí không gian. Hẻm Living có studio đầy đủ nội thất ở tầng 2, thuê theo tuần hoặc theo tháng.' },
     { q: 'Giờ check-in và check-out là mấy giờ?', a: 'Check-in từ 14:00; check-out trước 12:00. Nếu cần nhận phòng sớm, vui lòng liên hệ trước để Hẻm Nhà kiểm tra tình trạng phòng.' },
     { q: 'Phòng homestay dành cho bao nhiêu người?', a: 'Mỗi phòng homestay Sớm Mai, Mơ Trưa, Hoàng Hôn và Đêm Sao dành cho 2 người lớn, diện tích khoảng 23–25 m². Một số phòng có ban công.' },
     { q: 'Không lưu trú có thể đến Quando Quando Cafe không?', a: 'Có. Quando Quando Cafe đón cả khách không lưu trú, có bàn làm việc chung, wifi, góc sách và đĩa than.' },
@@ -15,7 +15,7 @@ const additional = {
   en: [
     { q: 'Where is Hẻm Nhà Living?', a: 'Hẻm Nhà Living is at 19/8A Tan Thuan Tay, Tan Thuan, District 7, Ho Chi Minh City, Vietnam. Phone / Zalo: 0912254657.' },
     { q: 'When does Hẻm Nhà Living open?', a: 'Hẻm Nhà Living plans to welcome guests on 20 Dec 2026 (expected). Register for Early Bird before the opening date (expected 20 Dec 2026) or contact 0912254657 to confirm your stay dates.' },
-    { q: 'What kinds of stay are available?', a: 'Hẻm Nhà Moments has four homestay rooms: Sớm Mai, Mơ Trưa, Hoàng Hôn and Đêm Sao. Ground-floor Hẻm DIY studios are for annual leases and personal styling. Furnished Hẻm Living studios on floor 2 offer weekly, monthly or annual stays.' },
+    { q: 'What kinds of stay are available?', a: 'Hẻm Nhà Moments has four homestay rooms: Sớm Mai, Mơ Trưa, Hoàng Hôn and Đêm Sao. Ground-floor Hẻm DIY studios are for long-term stays (6–12 month contracts) and personal styling. Furnished Hẻm Living studios on floor 2 can be rented by the week or month.' },
     { q: 'What are the check-in and check-out times?', a: 'Check-in starts at 14:00; check-out is before 12:00. Please contact Hẻm Nhà in advance to check availability for an early arrival.' },
     { q: 'How many guests can each homestay room accommodate?', a: 'Sớm Mai, Mơ Trưa, Hoàng Hôn and Đêm Sao each accommodate 2 adults and are approximately 23–25 m². Some rooms have a balcony.' },
     { q: 'Can non-residents visit Quando Quando Cafe?', a: 'Yes. Quando Quando Cafe welcomes non-residents, with coworking tables, wifi, books and vinyl.' },

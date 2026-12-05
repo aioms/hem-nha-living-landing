@@ -70,8 +70,8 @@ const homestayVi: LandingContent = {
     { id: 'gia', h2: 'Giá homestay Quận 7 tại Hẻm Nhà', paragraphs: [
       'Bảng trên ghi giá niêm yết mỗi đêm của từng phòng và giá “từ” đang hiển thị trên site. Điều kiện áp dụng giá “từ” sẽ được xác nhận khi bạn liên hệ 0912254657, vì vậy hãy hỏi trước khi đặt.',
       'Homestay ngắn ngày đặt cọc 50%. Hủy miễn phí trước giờ nhận phòng ít nhất 48 giờ; dưới 48 giờ hoặc không đến thì không hoàn tiền.',
-      'Nếu cần ở theo tuần hoặc tháng, xem bảng phòng studio thuê tuần, tháng và năm.',
-    ], links: [{ text: 'Chính sách hủy phòng', href: '/chinh-sach-huy-phong' }, { text: 'Studio thuê tháng Quận 7', href: '/studio-thue-thang-quan-7' }, { text: 'Bảng phòng thuê tuần, tháng, năm', href: '/thue-thang' }] },
+      'Nếu cần ở theo tuần hoặc tháng, xem bảng phòng studio thuê tuần, tháng và dài hạn.',
+    ], links: [{ text: 'Chính sách hủy phòng', href: '/chinh-sach-huy-phong' }, { text: 'Studio thuê tháng Quận 7', href: '/studio-thue-thang-quan-7' }, { text: 'Bảng phòng thuê tuần, tháng và dài hạn', href: '/thue-thang' }] },
     { id: 'tien-nghi', h2: 'Tiện nghi trong phòng và trong nhà', bullets: [
       'Mỗi phòng có bếp (bếp mini hoặc bếp tinh gọn, xem bảng phòng); Đêm Sao có màn chiếu.',
       'Ban công: Sớm Mai và Mơ Trưa (23 m² + ban công).',
@@ -106,8 +106,8 @@ const studioVi: LandingContent = {
   breadcrumb: 'Studio thuê tháng Quận 7',
   h1: 'Studio thuê tháng ở Tân Thuận, Quận 7',
   intro: [
-    'Hẻm Nhà Living có hai dòng studio trong ngôi nhà 5 tầng ở Tân Thuận: Hẻm Living đầy đủ nội thất ở tầng 2, thuê tuần, tháng hoặc năm; và Hẻm DIY ở tầng trệt, thuê theo năm, bạn tự bài trí. Nhà có Quando Quando Cafe và rooftop. Hẻm Nhà dự kiến mở cửa 20/12/2026.',
-    'Trang này giải thích vì sao thuê ở đây và giá gồm những gì. Bảng phòng đầy đủ nằm ở trang bảng phòng thuê tuần, tháng, năm.',
+    'Hẻm Nhà Living có hai dòng studio trong ngôi nhà 5 tầng ở Tân Thuận: Hẻm Living đầy đủ nội thất ở tầng 2, thuê theo tuần hoặc theo tháng; và Hẻm DIY ở tầng trệt, hợp đồng 6–12 tháng, bạn tự bài trí. Nhà có Quando Quando Cafe và rooftop. Hẻm Nhà dự kiến mở cửa 20/12/2026.',
+    'Trang này giải thích vì sao thuê ở đây và giá gồm những gì. Bảng phòng đầy đủ nằm ở trang bảng phòng thuê tuần, tháng và dài hạn.',
   ],
   sections: [
     { id: 'khac-biet', h2: 'Studio ở Hẻm Nhà khác căn hộ dịch vụ generic ở điểm nào', bullets: [
@@ -117,8 +117,8 @@ const studioVi: LandingContent = {
       'Xuất hóa đơn HKD theo yêu cầu.',
     ], paragraphs: ['Hẻm Nhà không cạnh tranh bằng mức giá thấp nhất: Hẻm Living công bố ở mức 7.x–8.x M đ/tháng. Đổi lại là không gian được thiết kế, cafe, rooftop và khả năng thuê theo tuần.'] },
     { id: 'hai-lua-chon', h2: 'Hai lựa chọn: Hẻm Living và Hẻm DIY', paragraphs: [
-      'Hẻm Living: studio đầy đủ nội thất ở tầng 2, khoảng 23 m² + ban công, bếp nhỏ (kitchenette), thuê tuần, tháng hoặc năm.',
-      'Hẻm DIY: studio ở tầng trệt, 22 m² + 8 m² sân hiên riêng, thuê theo năm (thanh toán theo tháng), bạn tự trang trí không gian.',
+      'Hẻm Living: studio đầy đủ nội thất ở tầng 2, khoảng 23 m² + ban công, bếp nhỏ (kitchenette), thuê theo tuần hoặc theo tháng.',
+      'Hẻm DIY: studio ở tầng trệt, 22 m² + 8 m² sân hiên riêng, hợp đồng 6–12 tháng (thanh toán theo tháng), bạn tự trang trí không gian.',
     ], table: { head: ['Căn', 'Dòng', 'Tầng', 'Diện tích', 'Sức chứa', 'Giá tuần', 'Giá tháng'], rows: [
       [{ text: 'Hẻm Minimal', href: '/thue-thang/hem-minimal' }, 'Living', 'Tầng 2', '23 m² + ban công', '1–2 người lớn', '2.x M đ', '7.x M đ'],
       [{ text: 'Hẻm Japandi', href: '/thue-thang/hem-japandi' }, 'Living', 'Tầng 2', '23 m² + ban công', '2 người lớn', '3.x M đ', '8.x M đ'],
@@ -126,17 +126,17 @@ const studioVi: LandingContent = {
       [{ text: 'Hẻm Scandi', href: '/thue-thang/hem-scandi' }, 'Living', 'Tầng 2', '23 m² + ban công', '2 người lớn', '3.x M đ', '8.x M đ'],
       [{ text: 'Hẻm DIY 1', href: '/thue-thang/hem-diy-1' }, 'DIY', 'Tầng trệt', '22 m² + 8 m² sân hiên', '1–2 người lớn', 'Theo năm', '4.x M đ'],
       [{ text: 'Hẻm DIY 2', href: '/thue-thang/hem-diy-2' }, 'DIY', 'Tầng trệt', '22 m² + 8 m² sân hiên', '2 người lớn', 'Theo năm', '5.x M đ'],
-    ] }, links: [{ text: 'Xem bảng phòng thuê tuần, tháng, năm', href: '/thue-thang' }] },
+    ] }, links: [{ text: 'Xem bảng phòng thuê tuần, tháng và dài hạn', href: '/thue-thang' }] },
     { id: 'gia', h2: 'Giá thuê tuần / tháng và chi phí phát sinh', bullets: [
       'Giá công bố dạng .x là nguồn tham chiếu; liên hệ để xác nhận tổng chi phí và phòng trống.',
-      'Giá thuê bao gồm wifi riêng (cáp quang, phủ toàn nhà). Điện và nước tính theo thực tế, theo đơn giá nhà nước.',
+      'Điện và nước tính riêng theo lượng dùng. Wifi, dọn rác và một số khoản khác được gộp vào phí combo — mức phí chưa chốt.',
       'Giặt sấy và dọn dẹp có mức ưu đãi cho cư dân; Hẻm Nhà sẽ báo mức phí khi bạn liên hệ.',
-      'Thuê dài hạn (tuần, tháng hoặc năm) đặt cọc theo thỏa thuận.',
-      'Chính sách hủy 48 giờ đang áp dụng trên site cho đặt phòng; điều khoản cụ thể cho hợp đồng tuần, tháng hoặc năm sẽ được xác nhận khi bạn liên hệ.',
+      'Studio thuê tuần, tháng hoặc hợp đồng dài hạn 6–12 tháng đặt cọc theo thỏa thuận.',
+      'Chính sách hủy 48 giờ đang áp dụng trên site cho đặt phòng; điều khoản cụ thể cho hợp đồng tuần, tháng hoặc dài hạn 6–12 tháng sẽ được xác nhận khi bạn liên hệ.',
     ], links: [{ text: 'Chính sách hủy phòng', href: '/chinh-sach-huy-phong' }] },
     { id: 'ai-hop', h2: 'Ai hợp ở đây', bullets: [
       'Ở vài tuần đến vài tháng: chọn Hẻm Living.',
-      'Ở theo năm và muốn tự bày trí: chọn Hẻm DIY.',
+      'Ở dài hạn (hợp đồng 6–12 tháng) và muốn tự bày trí: chọn Hẻm DIY.',
       'Làm việc từ xa: Mo-Japandi có góc làm việc với bàn gỗ; Quando Quando Cafe có bàn làm việc chung và wifi.',
       'Chỉ cần vài đêm: xem homestay Quận 7 của Hẻm Nhà.',
     ], links: [{ text: 'Homestay Quận 7', href: '/homestay-quan-7' }, { text: 'Quando Quando Cafe', href: '/cafe' }, { text: 'Rooftop và tiện ích', href: '/tien-ich' }] },
@@ -148,11 +148,11 @@ const studioVi: LandingContent = {
   ],
   faqTitle: 'Câu hỏi thường gặp về studio thuê tháng',
   faqs: [
-    { q: 'Studio thuê tháng ở Hẻm Nhà giá khoảng bao nhiêu?', a: 'Hẻm Living công bố dạng .x: 7.x hoặc 8.x M đ/tháng tùy căn, 2.x hoặc 3.x M đ/tuần. Hẻm DIY 1 khoảng 4.x M đ/tháng và Hẻm DIY 2 khoảng 5.x M đ/tháng, theo hợp đồng năm. Liên hệ để xác nhận tổng chi phí và phòng trống.' },
-    { q: 'Thuê theo tuần hoặc vài tháng được không?', a: 'Được với Hẻm Living: thuê tuần, tháng hoặc năm. Hẻm DIY thuê theo năm, thanh toán theo tháng.' },
+    { q: 'Studio thuê tháng ở Hẻm Nhà giá khoảng bao nhiêu?', a: 'Hẻm Living công bố dạng .x: 7.x hoặc 8.x M đ/tháng tùy căn, 2.x hoặc 3.x M đ/tuần. Hẻm DIY 1 khoảng 4.x M đ/tháng và Hẻm DIY 2 khoảng 5.x M đ/tháng, theo hợp đồng 6–12 tháng. Liên hệ để xác nhận tổng chi phí và phòng trống.' },
+    { q: 'Thuê theo tuần hoặc vài tháng được không?', a: 'Được với Hẻm Living: thuê theo tuần hoặc theo tháng. Hẻm DIY là hợp đồng 6–12 tháng, thanh toán theo tháng.' },
     { q: 'Phòng đã có nội thất chưa?', a: 'Hẻm Living đầy đủ nội thất. Hẻm DIY là không gian nguyên bản để bạn tự trang trí.' },
-    { q: 'Giá đã gồm điện, nước, wifi chưa?', a: 'Giá thuê gồm wifi. Điện và nước tính theo thực tế, theo đơn giá nhà nước.' },
-    { q: 'Thuê dài hạn cọc bao nhiêu?', a: 'Thuê dài hạn (tuần, tháng hoặc năm) đặt cọc theo thỏa thuận. Liên hệ 0912254657 để chốt điều kiện.' },
+    { q: 'Giá đã gồm điện, nước, wifi chưa?', a: 'Điện và nước tính riêng theo lượng dùng. Wifi, dọn rác và một số khoản khác được gộp vào phí combo — mức phí chưa chốt.' },
+    { q: 'Thuê dài hạn cọc bao nhiêu?', a: 'Studio thuê tuần, tháng hoặc hợp đồng dài hạn 6–12 tháng đặt cọc theo thỏa thuận. Liên hệ 0912254657 để chốt điều kiện.' },
     { q: 'Studio ở tầng nào, diện tích bao nhiêu?', a: 'Hẻm Living ở tầng 2, khoảng 23 m² + ban công. Hẻm DIY ở tầng trệt, 22 m² + 8 m² sân hiên.' },
     { q: 'Hẻm Nhà có xuất hóa đơn không?', a: 'Có, Hẻm Nhà xuất hóa đơn HKD theo yêu cầu.' },
     { q: 'Có giờ giới nghiêm không?', a: 'Không. Bạn ra vào 24/7. Giờ yên tĩnh là 22:00–07:00.' },
@@ -183,8 +183,8 @@ const shortStayEn: LandingContent = {
     { id: 'rooms', h2: 'The four short-stay rooms', paragraphs: ['Each room is private and sleeps two adults, about 23–25 m². The rates below are the live VND rates on the site, with the published “from” rate. The rule for when a “from” rate applies is confirmed when you contact us; ask the team to confirm VND rates for your dates.'],
       table: { head: ['Room', 'Sleeps', 'Size', 'Rate', 'Notes'], rows: roomRows('en') }, links: [{ text: 'See all four rooms', href: '/en/homestay' }] },
     { id: 'longer', h2: 'Staying a week or more', paragraphs: [
-      'Furnished Hẻm Living studios on floor 2 can be rented by the week, month or year. Ground-floor Hẻm DIY studios are annual and you style them yourself. Studio prices are shown as .x on the site.',
-    ], links: [{ text: 'Weekly, monthly & annual studios', href: '/en/thue-thang' }] },
+      'Furnished Hẻm Living studios on floor 2 can be rented by the week or month. Ground-floor Hẻm DIY studios are on a 6–12 month contract and you style them yourself. Studio prices are shown as .x on the site.',
+    ], links: [{ text: 'Weekly, monthly & long-term studios', href: '/en/thue-thang' }] },
     { id: 'house', h2: 'Cafe, rooftop, and house rules', bullets: [
       'Quando Quando Cafe is open to non-guests: shared work table, wifi, books and vinyl. It opens at 07:00.',
       'Rooftop 06:00–23:00; billiards and foosball 10:00–23:00; self-service laundry paid by QR.',
@@ -243,7 +243,7 @@ const phuMyHungVi: LandingContent = {
       'Ra vào 24/7 bằng khóa thông minh, không có giờ giới nghiêm.',
       'Giờ yên tĩnh 22:00–07:00; không hút thuốc trong phòng.',
       'Nếu cần ở theo tuần hoặc tháng, xem studio thuê tháng.',
-    ], links: [{ text: 'Studio thuê tháng Quận 7', href: '/studio-thue-thang-quan-7' }, { text: 'Bảng phòng thuê tuần, tháng, năm', href: '/thue-thang' }, { text: 'Homestay Quận 7', href: '/homestay-quan-7' }] },
+    ], links: [{ text: 'Studio thuê tháng Quận 7', href: '/studio-thue-thang-quan-7' }, { text: 'Bảng phòng thuê tuần, tháng và dài hạn', href: '/thue-thang' }, { text: 'Homestay Quận 7', href: '/homestay-quan-7' }] },
   ],
   faqTitle: 'Câu hỏi thường gặp về homestay gần Phú Mỹ Hưng',
   faqs: [
@@ -284,8 +284,8 @@ const seccVi: LandingContent = {
       'Ra vào 24/7 bằng khóa thông minh. Giờ yên tĩnh 22:00–07:00.',
     ], links: [{ text: 'Quando Quando Cafe', href: '/cafe' }, { text: 'Rooftop và tiện ích', href: '/tien-ich' }] },
     { id: 'o-lau', h2: 'Ở lâu hơn — studio thuê tuần hoặc tháng', paragraphs: [
-      'Nếu bạn cần ở nhiều hơn vài đêm, Hẻm Nhà có studio Hẻm Living đầy đủ nội thất ở tầng 2, thuê theo tuần, tháng hoặc năm.',
-    ], links: [{ text: 'Studio thuê tháng Quận 7', href: '/studio-thue-thang-quan-7' }, { text: 'Bảng phòng thuê tuần, tháng, năm', href: '/thue-thang' }, { text: 'Homestay Quận 7', href: '/homestay-quan-7' }, { text: 'Homestay gần Phú Mỹ Hưng', href: '/homestay-gan-phu-my-hung' }] },
+      'Nếu bạn cần ở nhiều hơn vài đêm, Hẻm Nhà có studio Hẻm Living đầy đủ nội thất ở tầng 2, thuê theo tuần hoặc theo tháng.',
+    ], links: [{ text: 'Studio thuê tháng Quận 7', href: '/studio-thue-thang-quan-7' }, { text: 'Bảng phòng thuê tuần, tháng và dài hạn', href: '/thue-thang' }, { text: 'Homestay Quận 7', href: '/homestay-quan-7' }, { text: 'Homestay gần Phú Mỹ Hưng', href: '/homestay-gan-phu-my-hung' }] },
   ],
   faqTitle: 'Câu hỏi thường gặp về chỗ ở gần SECC',
   faqs: [
@@ -318,7 +318,7 @@ const monthlyStudioEn: LandingContent = {
   breadcrumb: 'Monthly studio District 7',
   h1: 'Monthly studio in District 7 — Tan Thuan, not a hotel tower',
   intro: [
-    'Hẻm Nhà Living is a five-storey house at 19/8A Tan Thuan Tay, Tan Thuan, District 7. It has furnished Hẻm Living studios on floor 2 for weekly, monthly or annual stays, and unfurnished Hẻm DIY studios on the ground floor for annual leases. The house also has Quando Quando Cafe and a rooftop.',
+    'Hẻm Nhà Living is a five-storey house at 19/8A Tan Thuan Tay, Tan Thuan, District 7. It has furnished Hẻm Living studios on floor 2 for weekly or monthly stays, and unfurnished Hẻm DIY studios on the ground floor on a 6–12 month contract. The house also has Quando Quando Cafe and a rooftop.',
     'Planned opening: 20 Dec 2026 (expected).',
   ],
   sections: [
@@ -329,14 +329,14 @@ const monthlyStudioEn: LandingContent = {
       'HKD invoices on request.',
     ], paragraphs: ['Hẻm Nhà does not compete on the lowest price: Hẻm Living publishes at 7.x–8.x M VND per month. In return you get designed spaces, a cafe, a rooftop and the ability to rent by the week.'] },
     { id: 'two-lines', h2: 'Two studio lines: Hẻm Living and Hẻm DIY', paragraphs: [
-      'Hẻm Living: furnished studios on floor 2, about 23 m² + balcony, kitchenette, weekly, monthly or annual.',
-      'Hẻm DIY: ground-floor studios, 22 m² + 8 m² private patio, annual lease (monthly payments), you style the space.',
+      'Hẻm Living: furnished studios on floor 2, about 23 m² + balcony, kitchenette, weekly or monthly.',
+      'Hẻm DIY: ground-floor studios, 22 m² + 8 m² private patio, 6–12 month contract (monthly payments), you style the space.',
     ], table: { head: ['Unit', 'Line', 'Floor', 'Size', 'Sleeps', 'Weekly', 'Monthly'], rows: studioRows('en') }, links: [{ text: 'See all studios', href: '/en/thue-thang' }] },
-    { id: 'included', h2: 'What is included in the rent', bullets: [
+    { id: 'included', h2: 'Rent, utilities and other fees', bullets: [
       'Rates shown as .x are reference prices; contact to confirm the total cost and availability.',
-      'Rent includes private wifi (fibre, house-wide). Electricity and water are billed at actual consumption at government tariffs.',
+      'Electricity and water are billed separately by usage. Wifi, trash collection and some other services are bundled into a combo fee — the amount is not final yet.',
       'Laundry and cleaning are available at resident rates; Hẻm Nhà will confirm the fees when you contact them.',
-      'Long-term rentals (weekly, monthly or annual) have a deposit by agreement.',
+      'Weekly, monthly or 6–12 month studio contracts have a deposit by agreement.',
       'The 48-hour cancellation policy applies to bookings on the site; specific lease terms will be confirmed when you contact the team.',
     ], links: [{ text: 'Cancellation policy', href: '/en/chinh-sach-huy-phong' }] },
     { id: 'location', h2: 'Location in District 7', paragraphs: [
@@ -350,11 +350,11 @@ const monthlyStudioEn: LandingContent = {
   ],
   faqTitle: 'FAQ: monthly studio in District 7',
   faqs: [
-    { q: 'How much is a monthly studio at Hẻm Nhà Living?', a: 'Hẻm Living publishes rates in .x format: 7.x or 8.x M VND per month depending on the unit, 2.x or 3.x M VND per week. Hẻm DIY 1 is about 4.x M VND/month and Hẻm DIY 2 about 5.x M VND/month on annual leases. Contact +84 912 254 657 for the confirmed total.' },
-    { q: 'Can I rent by the week?', a: 'Yes. Hẻm Living studios can be rented by the week, month or year. Hẻm DIY is annual only, with monthly payments.' },
+    { q: 'How much is a monthly studio at Hẻm Nhà Living?', a: 'Hẻm Living publishes rates in .x format: 7.x or 8.x M VND per month depending on the unit, 2.x or 3.x M VND per week. Hẻm DIY 1 is about 4.x M VND/month and Hẻm DIY 2 about 5.x M VND/month on a 6–12 month contract. Contact +84 912 254 657 for the confirmed total.' },
+    { q: 'Can I rent by the week?', a: 'Yes. Hẻm Living studios can be rented by the week or month. Hẻm DIY is a 6–12 month contract, with monthly payments.' },
     { q: 'Are the studios furnished?', a: 'Hẻm Living is fully furnished. Hẻm DIY is an empty shell for you to style yourself.' },
-    { q: 'Is wifi included?', a: 'Yes. Electricity and water are billed at actual usage at government tariffs.' },
-    { q: 'What is the deposit?', a: 'Long-term rentals (weekly, monthly or annual) have a deposit by agreement. Contact 0912254657 to confirm terms.' },
+    { q: 'Is wifi included?', a: 'Wifi, trash collection and some other services are bundled into a combo fee — the amount is not final yet. Electricity and water are billed separately by usage.' },
+    { q: 'What is the deposit?', a: 'Weekly, monthly or 6–12 month studio contracts have a deposit by agreement. Contact 0912254657 to confirm terms.' },
     { q: 'Where is the house?', a: '19/8A Tan Thuan Tay, Tan Thuan, District 7, Ho Chi Minh City. It is in Tan Thuan, not inside Phu My Hung.' },
     { q: 'Can Hẻm Nhà help with residence registration?', a: 'Yes. Hẻm Nhà can help foreign guests with temporary residence registration (tạm trú).' },
     { q: 'When does the house open?', a: 'Hẻm Nhà Living plans to open on 20 Dec 2026 (expected). Contact +84 912 254 657 or hii.hemnhaliving@gmail.com.' },

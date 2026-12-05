@@ -3,7 +3,7 @@ import { Room } from '../types';
 export const DIY_LIVING_ROOMS: Room[] = [
   // ==========================================
   // PHÂN LOẠI 1: HẺM DIY (2 PHÒNG TẦNG TRỆT)
-  // Thuê dài hạn theo năm · Tự do DIY không gian
+  // Thuê dài hạn, hợp đồng 6–12 tháng · Tự do DIY không gian
   // ==========================================
   {
     id: 'hem-diy-1',
@@ -11,7 +11,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     name: 'Hẻm DIY 1',
     subtitle: 'The Ground Creative Patio',
     category: 'diy',
-    leaseTerm: 'Thuê dài hạn theo năm (Yearly Lease)',
+    leaseTerm: 'Hợp đồng dài hạn 6–12 tháng (6–12 month contract)',
     concept: 'Sân vườn riêng · Cửa sổ gập mở đón gió · Tự do DIY không gian',
     story: 'Nằm tại tầng trệt yên tĩnh với khoảng sân vườn và giàn pergola gỗ mộc riêng biệt. Điểm nhấn là hệ cửa sổ gập lớn mở trọn ra không gian ngoài trời riêng biệt, sofa daybed thư giãn và khu bếp hiện đại. Đây là không gian nguyên bản lý tưởng cho những người yêu sáng tạo.',
     area: '22 m² (+ 8 m² sân hiên riêng)',
@@ -25,7 +25,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
       'Sofabed linh hoạt tiện nghi',
       'Kệ bếp tiêu chuẩn & tủ lạnh Inverter',
       'Tự do sắp xếp & trang trí lại nội thất theo cách riêng',
-      'Miễn phí wifi tốc độ cao',
+      'Wifi cáp quang — gộp trong phí combo (mức phí chưa chốt)',
       'Khu giặt sấy thanh toán tự động của toà nhà',
       'Ưu đãi khi sử dụng Quando Quando cafe',
       'Tự do sử dụng Rooftop',
@@ -77,7 +77,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     name: 'Hẻm DIY 2',
     subtitle: 'The Botanical Green Nook',
     category: 'diy',
-    leaseTerm: 'Thuê dài hạn theo năm (Yearly Lease)',
+    leaseTerm: 'Hợp đồng dài hạn 6–12 tháng (6–12 month contract)',
     concept: 'Sắc xanh Olive · Bậu cửa sổ ngắm vườn cây · Không gian cá nhân hóa',
     story: 'Căn phòng mang sắc xanh rêu olive thanh lịch kết hợp cùng nội thất gỗ trầm ấm. Sở hữu bậu cửa sổ rộng kịch sàn nhìn ra mảng xanh nhiệt đới — nơi bạn có thể ngồi đọc sách, nhâm nhi tách trà hay đặt bàn làm việc hướng ra thiên nhiên.',
     area: '22 m² (+ 8 m² sân hiên riêng)',
@@ -89,7 +89,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
       'Bậu cửa sổ bay window rộng rãi tích hợp góc ngồi ngắm vườn cây',
       'Giường đôi tone gỗ với đệm lò xo êm ái',
       'Được quyền đóng kệ, treo đồ và tự trang trí không gian sống',
-      'Miễn phí wifi tốc độ cao',
+      'Wifi cáp quang — gộp trong phí combo (mức phí chưa chốt)',
       'Khu giặt sấy thanh toán tự động của toà nhà',
       'Ưu đãi khi sử dụng Quando Quando cafe',
       'Tự do sử dụng Rooftop',
@@ -97,7 +97,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     features: {
       highlight: 'Bậu cửa sổ nhìn ra vườn cây xanh mát & tone màu xanh olive quý phái',
       atmosphere: 'Thư thái, gần gũi với thiên nhiên, truyền cảm hứng sống chậm',
-      suitableFor: 'Khách định cư dài hạn từ 1 năm trở lên, chuyên gia làm việc từ xa',
+      suitableFor: 'Khách thuê dài hạn (hợp đồng 6–12 tháng), chuyên gia làm việc từ xa',
     },
     images: [
       {
@@ -138,7 +138,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
 
   // ==========================================
   // PHÂN LOẠI 2: HẺM LIVING (4 PHÒNG TẦNG 2)
-  // Linh hoạt theo tuần / tháng / năm · Full tiện nghi
+  // Linh hoạt theo tuần hoặc tháng · Full tiện nghi
   // ==========================================
   {
     id: 'hem-minimal',
@@ -146,9 +146,9 @@ export const DIY_LIVING_ROOMS: Room[] = [
     name: 'Hẻm Minimal',
     subtitle: 'Pure Minimalist Living',
     category: 'living',
-    leaseTerm: 'Linh hoạt: Theo Tuần · Tháng · Năm',
+    leaseTerm: 'Linh hoạt: Theo tuần hoặc tháng',
     concept: 'Tối giản thuần khiết · Giường đệm pallet mộc · Ban công ngập sáng',
-    story: 'Mang âm hưởng tối giản, căn studio lược bỏ mọi chi tiết rườm rà để nhường chỗ cho sự tĩnh lặng của tâm trí. Sự kết hợp giữa ánh sáng tự nhiên, chất liệu mộc mạc và màu sắc ấm áp tạo nên một không gian linh hoạt, hoàn hảo để bạn thong dong nán lại từ vài tuần đến cả năm.',
+    story: 'Mang âm hưởng tối giản, căn studio lược bỏ mọi chi tiết rườm rà để nhường chỗ cho sự tĩnh lặng của tâm trí. Sự kết hợp giữa ánh sáng tự nhiên, chất liệu mộc mạc và màu sắc ấm áp tạo nên một không gian linh hoạt, hoàn hảo để bạn thong dong nán lại từ vài tuần đến vài tháng.',
     area: '23 m² + ban công',
     capacity: '1–2 người lớn',
     bedType: '1 Sofabed linh hoạt',
@@ -208,7 +208,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     name: 'Hẻm Japandi',
     subtitle: 'Harmonious Japanese & Nordic',
     category: 'living',
-    leaseTerm: 'Linh hoạt: Theo Tuần · Tháng · Năm',
+    leaseTerm: 'Linh hoạt: Theo tuần hoặc tháng',
     concept: 'Vách nan gỗ Wabi-sabi · Bục giật cấp đa năng · Tinh tế & tiện nghi',
     story: 'Japandi là sự kết hợp hoàn hảo giữa nét trầm mặc của kiến trúc Nhật Bản và sự ấm cúng tiện nghi vùng Scandinavia. Từng mét vuông của studio đều được tính toán cẩn thận để tối ưu công năng mà vẫn giữ trọn vẹn cảm giác thư thái cho người ở.',
     area: '23 m² + ban công',
@@ -230,7 +230,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     features: {
       highlight: 'Bục giường giật cấp đa năng và vách lam gỗ trang trí nghệ thuật',
       atmosphere: 'Ấm áp, chỉn chu, đậm chất nghỉ dưỡng boutique cao cấp',
-      suitableFor: 'Cặp đôi, chuyên gia công tác từ 1 tuần đến vài tháng/năm',
+      suitableFor: 'Cặp đôi, chuyên gia công tác từ 1 tuần đến vài tháng',
     },
     images: [
       {
@@ -274,7 +274,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     name: 'Hẻm Mo-Japandi',
     subtitle: 'Modern Japandi Workspace',
     category: 'living',
-    leaseTerm: 'Linh hoạt: Theo Tuần · Tháng · Năm',
+    leaseTerm: 'Linh hoạt: Theo tuần hoặc tháng',
     concept: 'Bàn làm việc cong công thái học · Mảng gạch kính lấy sáng · Thời thượng',
     story: 'Với tinh thần Modern-Japandi hiện đại mà tĩnh tại, căn phòng là "trạm sạc" lý tưởng cho người làm việc từ xa. Mọi chi tiết đều được tối ưu để bạn vừa bứt phá năng suất, vừa trọn vẹn tái tạo năng lượng.',
     area: '23 m² + ban công',
@@ -327,7 +327,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     name: 'Hẻm Scandi',
     subtitle: 'The Bright Scandinavian Sanctuary',
     category: 'living',
-    leaseTerm: 'Linh hoạt: Theo Tuần · Tháng · Năm',
+    leaseTerm: 'Linh hoạt: Theo tuần hoặc tháng',
     concept: 'Scandinavian tươi sáng · Giường bục trắng tinh tế · Ban công đón nắng',
     story: 'Với tone Scandinavia thuần khiết, không gian mở ra một bản hòa ca êm dịu của tông màu trắng kem và gỗ sồi ấm áp. Mọi góc nhỏ đều được chăm chút khéo léo để mang lại cảm giác trong lành và thư thái tuyệt đối',
     area: '23 m² + ban công',
@@ -349,7 +349,7 @@ export const DIY_LIVING_ROOMS: Room[] = [
     features: {
       highlight: 'Giường platform trắng tinh khôi giật cấp mở ra ban công đón gió trời',
       atmosphere: 'Trong trẻo, tươi mới, tràn ngập năng lượng tích cực mỗi sớm mai',
-      suitableFor: 'Khách thuê theo tuần hoặc định cư dài hạn theo tháng/năm',
+      suitableFor: 'Khách thuê theo tuần hoặc theo tháng',
     },
     images: [
       {

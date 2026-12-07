@@ -16,7 +16,7 @@ export const ROOMS: Room[] = [
     floor: 'Tầng 1 — Mặt trước hướng nắng sớm',
     shortTermPrice: 649000,
     originalShortTermPrice: 749000,
-    pricingTableUrl: '#bang-gia',
+    pricingTableUrl: 'https://drive.google.com/file/d/1VEXfUDT5WU2j9Vms_2oleTvKlPfD_Of7/view?usp=drive_link',
     amenities: [
       'Tông màu trắng thanh khiết và gỗ sồi ấm áp.',
       'Đèn trần đám mây bồng bềnh độc đáo.',
@@ -77,7 +77,7 @@ export const ROOMS: Room[] = [
     floor: 'Tầng 1 — Tầm nhìn thoáng đãng',
     shortTermPrice: 579000,
     originalShortTermPrice: 669000,
-    pricingTableUrl: '#bang-gia',
+    pricingTableUrl: 'https://drive.google.com/file/d/1VEXfUDT5WU2j9Vms_2oleTvKlPfD_Of7/view?usp=drive_link',
     amenities: [
       'Tông cam đất trầm dịu mắt, xoa dịu cái nắng chói chang.',
       'Đèn lông vũ bềnh bồng, mộng mơ.',
@@ -134,7 +134,7 @@ export const ROOMS: Room[] = [
     floor: 'Tầng 1 — Tầm nhìn ngắm hoàng hôn đắt giá',
     shortTermPrice: 689000,
     originalShortTermPrice: 799000,
-    pricingTableUrl: '#bang-gia',
+    pricingTableUrl: 'https://drive.google.com/file/d/1VEXfUDT5WU2j9Vms_2oleTvKlPfD_Of7/view?usp=drive_link',
     amenities: [
       'Tường ombre chuyển màu rực rỡ, lãng mạn lúc chiều tà.',
       'Giường êm ái, độc đáo với sắc pastel ngọt ngào.',
@@ -204,7 +204,7 @@ export const ROOMS: Room[] = [
     floor: 'Tầng 1 — Yên tĩnh tuyệt đối',
     shortTermPrice: 729000,
     originalShortTermPrice: 839000,
-    pricingTableUrl: '#bang-gia',
+    pricingTableUrl: 'https://drive.google.com/file/d/1VEXfUDT5WU2j9Vms_2oleTvKlPfD_Of7/view?usp=drive_link',
     amenities: [
       'Mảng tường & trần nhà lấp lánh vì sao như vũ trụ thu nhỏ.',
       'Màn chiếu rộng & sống động',

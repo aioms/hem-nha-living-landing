@@ -93,10 +93,10 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
       }`}
       aria-label="Site navigation"
     >
-      <div className="max-w-[1280px] mx-auto px-6 md:px-10 lg:px-16 flex items-center justify-between h-16 md:h-20">
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-12 flex items-center justify-between gap-4 h-16 md:h-20">
         {/* Logo */}
         <a href={localizedPath(tabPath('home'), language)} onClick={() => setMenuOpen(false)}
-          className="flex items-center gap-3 group text-left cursor-pointer focus:outline-none"
+          className="flex items-center gap-3 group text-left cursor-pointer focus:outline-none shrink-0"
           aria-label="Hẻm Nhà Living — Trang chủ"
         >
           <Image
@@ -104,14 +104,14 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
             loading="eager"
             sizes="52px"
             alt="Hẻm Nhà Living logo"
-            className="h-11 w-11 md:h-13 md:w-13 object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-xs"
+            className="h-11 w-11 md:h-13 md:w-13 object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-xs shrink-0"
           />
           <div className={`transition-colors duration-300 ${textColor}`}>
-            <span className="font-sans font-medium text-xl md:text-2xl block leading-tight tracking-tight">
+            <span className="font-sans font-medium text-xl md:text-2xl block leading-tight tracking-tight whitespace-nowrap">
               Hẻm Nhà
             </span>
             <span
-              className={`font-sans text-[0.62rem] md:text-[0.68rem] tracking-[0.25em] uppercase block font-semibold ${
+              className={`font-sans text-[0.62rem] md:text-[0.68rem] tracking-[0.25em] uppercase block font-semibold whitespace-nowrap ${
                 isHeaderDark ? 'text-nagi-goldLight' : 'text-nagi-terracotta'
               }`}
             >
@@ -121,11 +121,11 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
         </a>
 
         {/* Desktop nav links */}
-        <ul className="hidden md:flex items-center gap-1 lg:gap-2" role="list">
+        <ul className="hidden xl:flex items-center gap-1 2xl:gap-2 shrink-0" role="list">
           {/* Home */}
           <li>
             <a href={localizedPath(tabPath('home'), language)} onClick={() => setMenuOpen(false)}
-              className={`px-3.5 py-1.5 rounded-full font-sans text-xs lg:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
+              className={`px-3 py-1.5 rounded-full font-sans text-sm tracking-wide transition-all duration-200 cursor-pointer whitespace-nowrap ${
                 currentTab === 'home' ? activeDesktopNav : inactiveDesktopNav
               }`}
             >
@@ -136,7 +136,7 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
           {/* Hẻm Nhà Moments Tab */}
           <li>
             <a href={localizedPath(tabPath('moments'), language)} onClick={() => setMenuOpen(false)}
-              className={`px-3.5 py-1.5 rounded-full font-sans text-xs lg:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
+              className={`px-3 py-1.5 rounded-full font-sans text-sm tracking-wide transition-all duration-200 cursor-pointer whitespace-nowrap ${
                 currentTab === 'moments' ? activeDesktopNav : inactiveDesktopNav
               }`}
             >
@@ -147,7 +147,7 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
           {/* Hẻm Nhà DIY & Living Tab */}
           <li>
             <a href={localizedPath(tabPath('diy-living'), language)} onClick={() => setMenuOpen(false)}
-              className={`px-3.5 py-1.5 rounded-full font-sans text-xs lg:text-sm tracking-wide transition-all duration-200 cursor-pointer ${
+              className={`px-3 py-1.5 rounded-full font-sans text-sm tracking-wide transition-all duration-200 cursor-pointer whitespace-nowrap ${
                 currentTab === 'diy-living' ? activeDesktopNav : inactiveDesktopNav
               }`}
             >
@@ -184,7 +184,7 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
         </ul>
 
         {/* Right controls: Language Switcher + CTA Button */}
-        <div className="hidden md:flex items-center gap-3">
+        <div className="hidden xl:flex items-center gap-3 shrink-0">
           {/* Language Switcher */}
           <div
             className="inline-flex items-center p-0.5 rounded-full border border-black/15 bg-white/40 backdrop-blur-xs text-xs font-sans transition-all duration-200 text-nagi-cardEdge"
@@ -218,7 +218,7 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
           {/* CTA Button matching reference image: warm sand/gold rounded button */}
           <button
             onClick={onBookingOpen}
-            className="text-xs lg:text-sm px-5 py-2.5 rounded-full bg-[#d9c7b0] hover:bg-[#cbb599] text-[#223035] font-semibold transition-all duration-200 shadow-sm cursor-pointer"
+            className="text-sm px-5 py-2.5 rounded-full bg-[#d9c7b0] hover:bg-[#cbb599] text-[#223035] font-semibold transition-all duration-200 shadow-sm cursor-pointer whitespace-nowrap shrink-0"
             aria-label={t.nav.checkAvailability}
           >
             {t.nav.checkAvailability}
@@ -226,7 +226,7 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
         </div>
 
         {/* Mobile controls (Language + Hamburger) */}
-        <div className="flex md:hidden items-center gap-2">
+        <div className="flex xl:hidden items-center gap-2 shrink-0">
           {/* Mobile Language Switcher */}
           <div
             className="inline-flex items-center p-0.5 rounded-full border border-black/15 bg-white/40 backdrop-blur-xs text-[11px] font-sans transition-all duration-200 text-nagi-cardEdge"
@@ -285,7 +285,7 @@ export default function Navigation({ currentTab, onBookingOpen, initialPath }: N
 
       {/* Mobile menu drawer */}
       <div
-        className={`md:hidden transition-all duration-300 ease-in-out overflow-hidden ${
+        className={`xl:hidden transition-all duration-300 ease-in-out overflow-hidden ${
           menuOpen ? 'max-h-[85vh] opacity-100 shadow-2xl' : 'max-h-0 opacity-0 pointer-events-none'
         }`}
         aria-hidden={!menuOpen}

@@ -179,7 +179,7 @@ export const ROOM_TRANSLATIONS_EN: Record<string, RoomTranslationItem> = {
   'hem-minimal': {
     concept: 'Pure Minimalism · Natural Pallet Platform · Sunlit Balcony',
     story: 'Channeling clean minimalist serenity, this studio strips away visual clutter to make room for mental stillness. Organic textures, gentle morning daylight, and warm neutral tones create a versatile retreat, perfect for lingering from a few weeks to a full year.',
-    floor: '2nd Floor — Minimalist essentials & balcony',
+    floor: '2nd Floor — Minimalist living, full life',
     bedType: '1 Flexible Queen Sofabed',
     capacity: '1–2 adults',
     leaseTerm: 'Flexible: Weekly · Monthly · Annual',

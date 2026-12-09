@@ -9,6 +9,7 @@ import { getRoomTheme, formatPriceCompact } from '../utils/themes';
 import { useLanguage } from '../context/LanguageContext';
 import { getLocalizedRoom } from '../utils/localizedContent';
 import { submitRegularBooking } from '../services/bookingService';
+import { trackMetaLead } from '../analytics';
 import {
   getCheckInMinDate,
   getCheckOutMinDate,
@@ -121,6 +122,7 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
   })();
 
   const handleSubmit = async () => {
+    if (isLoading) return;
     setIsLoading(true);
 
     try {
@@ -137,7 +139,7 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
 
       const estimatedPrice = selectedRoom ? estimatePrice(selectedRoom) : '';
 
-      await submitRegularBooking({
+      const result = await submitRegularBooking({
         stayType: stayTypeLabel,
         fullName: form.fullName.trim(),
         phone: form.phone.trim(),
@@ -151,6 +153,7 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
       });
 
       setSubmitted(true);
+      if (result.status === 'success') trackMetaLead();
     } catch (err) {
       console.error('Error submitting regular booking:', err);
       // Fallback: đã được lưu trong localStorage nên vẫn đánh dấu submitted

@@ -52,10 +52,9 @@ async function postToGoogleAppsScript(payload: any): Promise<BookingApiResponse>
         message: result.message || 'Thành công',
       };
     } catch {
-      // Trường hợp Google Apps Script trả về plain text hoặc redirect thành công
       return {
-        status: 'success',
-        message: 'Ghi nhận thành công.',
+        status: 'error',
+        message: 'Máy chủ chưa xác nhận đã ghi nhận thông tin.',
       };
     }
   } catch (error: any) {

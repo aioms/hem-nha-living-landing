@@ -9,7 +9,7 @@ import {
   EARLY_BIRD_DEFAULT_EXPECTED_DATE,
   EARLY_BIRD_EXPECTED_DATE_OPTIONS,
 } from '../config/booking';
-import { trackEvent } from '../analytics';
+import { trackEvent, trackMetaLead } from '../analytics';
 
 interface EarlyBirdModalProps {
   isOpen: boolean;
@@ -59,7 +59,7 @@ export default function EarlyBirdModal({ isOpen, onClose, formUrl }: EarlyBirdMo
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!form.fullName.trim() || !form.phone.trim()) return;
+    if (isSubmitting || !form.fullName.trim() || !form.phone.trim()) return;
 
     setIsSubmitting(true);
     setErrorMessage(null);
@@ -68,7 +68,7 @@ export default function EarlyBirdModal({ isOpen, onClose, formUrl }: EarlyBirdMo
       const stayOptionLabel = formatEarlyBirdStayOption(form.stayType, language);
       const expectedPeriodLabel = formatEarlyBirdExpectedDate(form.expectedDate, language);
 
-      await submitEarlyBirdBooking({
+      const result = await submitEarlyBirdBooking({
         fullName: form.fullName.trim(),
         phone: form.phone.trim(),
         email: form.email.trim() || undefined,
@@ -79,6 +79,7 @@ export default function EarlyBirdModal({ isOpen, onClose, formUrl }: EarlyBirdMo
 
       setSubmitted(true);
       trackEvent('generate_lead', { method: 'early_bird' });
+      if (result.status === 'success') trackMetaLead();
     } catch (err: any) {
       console.error('Error submitting early bird:', err);
       // Vẫn hiển thị hoàn tất vì đã lưu dự phòng vào localStorage

@@ -4,8 +4,20 @@ export function trackEvent(name: string, params?: Record<string, unknown>): void
     window.gtag('event', name, params);
     return;
   }
+  pushDataLayerEvent(name, params);
+}
+
+function pushDataLayerEvent(name: string, params?: Record<string, unknown>): void {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push(params ? { event: name, ...params } : { event: name });
+}
+
+export function trackMetaLead(): void {
+  pushDataLayerEvent('meta_lead');
+}
+
+export function trackMetaPageView(): void {
+  pushDataLayerEvent('meta_page_view');
 }
 
 function classifyHref(href: string): string | null {

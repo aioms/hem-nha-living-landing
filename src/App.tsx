@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Navigation, { NavTab } from './components/Navigation';
 import HeroSection from './components/HeroSection';
 import IntroSection from './components/IntroSection';
@@ -25,11 +25,12 @@ import { updateHead } from './seo/metadata';
 import FaqPage from './components/FaqPage';
 import RoomPage from './components/RoomPage';
 import LandingPage from './components/LandingPage';
-import { trackEvent } from './analytics';
+import { trackEvent, trackMetaPageView } from './analytics';
 
 export default function App({ initialPath = '/' }: { initialPath?: string }) {
   const { language } = useLanguage();
   const [path, setPath] = useState(initialPath);
+  const lastTrackedPath = useRef(initialPath.replace(/\/+$/, ''));
   const route = findRoute(path);
   const currentTab = route?.view || 'home';
   const policyTab = route?.policy || 'all';
@@ -74,6 +75,11 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
 
   useEffect(() => {
     updateHead(path, language);
+    const pagePath = path.replace(/\/+$/, '');
+    if (pagePath !== lastTrackedPath.current) {
+      lastTrackedPath.current = pagePath;
+      trackMetaPageView();
+    }
     const id = window.location.hash.slice(1);
     // Scroll only after React has committed the new view.
     const frame = requestAnimationFrame(() => {

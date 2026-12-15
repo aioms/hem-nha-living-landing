@@ -75,3 +75,20 @@ test('booking blocks continue when check-in is before opening (en)', async ({ pa
   await expect(page.getByRole('alert')).toHaveText('We welcome guests from 20 Dec 2026.');
   await expect(page.getByRole('button', { name: /Continue to Select Room/ })).toBeDisabled();
 });
+
+for (const [routePath, homePath] of [['/early-bird', '/'], ['/en/early-bird', '/en']] as const) {
+  test(`direct link ${routePath} opens early bird modal and closes back to home`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', err => errors.push(err.message));
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(routePath);
+    const dialog = page.getByRole('dialog');
+    await expect(dialog).toBeVisible();
+    await expect(dialog.locator('#earlybird-expected-date')).toBeVisible();
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
+    await dialog.getByRole('button', { name: /^(Đóng|Close)$/ }).click();
+    await expect(dialog).toHaveCount(0);
+    await expect(page).toHaveURL(new RegExp(`${homePath === '/' ? '\\/$' : '\\/en$'}`));
+    expect(errors).toEqual([]);
+  });
+}

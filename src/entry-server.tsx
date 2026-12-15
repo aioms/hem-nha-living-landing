@@ -5,7 +5,8 @@ import { LanguageProvider } from './context/LanguageContext';
 import { ROUTES, ORIGIN, routePaths, languageFromPath } from './seo/routes';
 import { renderHead, routeSitemapImages } from './seo/metadata';
 
-export const paths = ROUTES.flatMap(routePaths);
+export const paths = ROUTES.filter(route => !route.noindex).flatMap(routePaths);
+export const prerenderPaths = ROUTES.flatMap(routePaths);
 export { ORIGIN, routeSitemapImages };
 export function render(path: string) {
   const language = languageFromPath(path);

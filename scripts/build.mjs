@@ -5,9 +5,9 @@ import path from 'node:path';
 await build();
 await build({ build: { ssr: 'src/entry-server.tsx', outDir: '.ssr', copyPublicDir: false, emptyOutDir: true } });
 try {
-  const { paths, render, ORIGIN, routeSitemapImages } = await import('../.ssr/entry-server.js');
+  const { paths, prerenderPaths, render, ORIGIN, routeSitemapImages } = await import('../.ssr/entry-server.js');
   const template = await readFile('dist/index.html', 'utf8');
-  for (const route of [...paths, '/404']) {
+  for (const route of [...(prerenderPaths || paths), '/404']) {
     const { html, head, language } = render(route);
     const result = template.replace('<html lang="vi"', `<html lang="${language}"`)
       .replace('<!--seo-head-->', head)

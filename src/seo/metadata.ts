@@ -342,7 +342,7 @@ export function renderHead(path: string, language: Language) {
   const { title, description, canonical, image, imageAlt, imageWidth, imageHeight, route } = metadata(path, language);
   const meta = (key: string, value: string, property = false) => `<meta data-seo ${property ? 'property' : 'name'}="${key}" content="${escapeHtml(value)}" />`;
   return [
-    `<title data-seo>${escapeHtml(title)}</title>`, meta('description', description), meta('robots', route ? 'index, follow, max-image-preview:large' : 'noindex, follow'),
+    `<title data-seo>${escapeHtml(title)}</title>`, meta('description', description), meta('robots', route && !route.noindex ? 'index, follow, max-image-preview:large' : 'noindex, follow'),
     `<link data-seo rel="canonical" href="${escapeHtml(canonical)}" />`,
     ...alternates(route, path).map(([lang, href]) => `<link data-seo rel="alternate" hreflang="${lang}" href="${escapeHtml(href)}" />`),
     meta('og:type', 'website', true), meta('og:site_name', 'Hẻm Nhà Living', true), meta('og:locale', language === 'vi' ? 'vi_VN' : 'en_US', true), meta('og:locale:alternate', language === 'vi' ? 'en_US' : 'vi_VN', true), meta('og:url', canonical, true), meta('og:title', title, true), meta('og:description', description, true), meta('og:image', image, true), meta('og:image:width', imageWidth, true), meta('og:image:height', imageHeight, true), meta('og:image:alt', imageAlt, true),

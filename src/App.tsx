@@ -38,7 +38,7 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
   const [selectedRoom, setSelectedRoom] = useState<Room | null>(null);
   const [detailModalOpen, setDetailModalOpen] = useState(false);
   const [roomForDetail, setRoomForDetail] = useState<Room | null>(null);
-  const [earlyBirdOpen, setEarlyBirdOpen] = useState(false);
+  const [earlyBirdOpen, setEarlyBirdOpen] = useState(() => Boolean(route?.openEarlyBird));
 
   useEffect(() => { document.documentElement.dataset.hydrated = 'true'; }, []);
 
@@ -72,6 +72,10 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
       document.removeEventListener('click', click);
     };
   }, [language]);
+
+  useEffect(() => {
+    setEarlyBirdOpen(Boolean(findRoute(path)?.openEarlyBird));
+  }, [path]);
 
   useEffect(() => {
     updateHead(path, language);
@@ -108,6 +112,13 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
   const openDetail = (room: Room) => {
     setRoomForDetail(room);
     setDetailModalOpen(true);
+  };
+
+  const closeEarlyBird = () => {
+    setEarlyBirdOpen(false);
+    if (route?.openEarlyBird) {
+      navigate(localizedPath('/', language));
+    }
   };
 
   return (
@@ -229,7 +240,7 @@ export default function App({ initialPath = '/' }: { initialPath?: string }) {
       {/* Early Bird Registration Modal */}
       <EarlyBirdModal
         isOpen={earlyBirdOpen}
-        onClose={() => setEarlyBirdOpen(false)}
+        onClose={closeEarlyBird}
       />
     </>
   );

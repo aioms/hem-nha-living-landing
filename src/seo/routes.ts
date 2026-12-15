@@ -14,6 +14,8 @@ export interface Route {
   roomId?: string;
   policy?: Policy;
   landing?: LandingId;
+  noindex?: boolean;
+  openEarlyBird?: boolean;
   // Landing pages exist in one language only and declare their own hreflang counterparts.
   languages?: Language[];
   alternates?: Partial<Record<Language, string>>;
@@ -37,6 +39,7 @@ export const ROUTES: Route[] = [
   { path: '/homestay-gan-phu-my-hung', view: 'landing', landing: 'homestay-gan-phu-my-hung', languages: ['vi'], alternates: { vi: '/homestay-gan-phu-my-hung' }, title: ['Homestay gần Phú Mỹ Hưng, Quận 7 | Hẻm Nhà Living', 'Homestay gần Phú Mỹ Hưng, Quận 7 | Hẻm Nhà Living'], description: ['Hẻm Nhà Living cách Phú Mỹ Hưng (Tôn Dật Tiên) khoảng 4,1 km, tại 19/8A Tân Thuận Tây, Quận 7. Bốn phòng homestay cho 2 người, check-in 14:00. Dự kiến đón khách 20/12/2026. Liên hệ 0912254657.', 'Hẻm Nhà Living cách Phú Mỹ Hưng (Tôn Dật Tiên) khoảng 4,1 km, tại 19/8A Tân Thuận Tây, Quận 7. Bốn phòng homestay cho 2 người, check-in 14:00. Dự kiến đón khách 20/12/2026. Liên hệ 0912254657.'] },
   { path: '/cho-o-gan-secc', view: 'landing', landing: 'cho-o-gan-secc', languages: ['vi'], alternates: { vi: '/cho-o-gan-secc' }, title: ['Chỗ ở gần SECC Quận 7 — Homestay Hẻm Nhà Living', 'Chỗ ở gần SECC Quận 7 — Homestay Hẻm Nhà Living'], description: ['Hẻm Nhà Living cách SECC (Trung tâm Hội chợ Triển lãm Sài Gòn) khoảng 3,8 km, tại Tân Thuận, Quận 7. Bốn phòng cho 2 người, check-in 14:00. Dự kiến đón khách 20/12/2026. Liên hệ 0912254657.', 'Hẻm Nhà Living cách SECC (Trung tâm Hội chợ Triển lãm Sài Gòn) khoảng 3,8 km, tại Tân Thuận, Quận 7. Bốn phòng cho 2 người, check-in 14:00. Dự kiến đón khách 20/12/2026. Liên hệ 0912254657.'] },
   { path: '/monthly-studio-district-7', view: 'landing', landing: 'monthly-studio-district-7', languages: ['en'], alternates: { vi: '/studio-thue-thang-quan-7', en: '/en/monthly-studio-district-7' }, title: ['Monthly Studio in District 7, Saigon | Hẻm Nhà Living', 'Monthly Studio in District 7, Saigon | Hẻm Nhà Living'], description: ['Furnished studios for weekly or monthly stays at 19/8A Tan Thuan Tay, District 7. Floor 2, about 23 m² + balcony, wifi included. Hẻm DIY ground-floor studios for annual leases. Opening 20 Dec 2026 (expected). WhatsApp/Zalo +84 912 254 657.', 'Furnished studios for weekly or monthly stays at 19/8A Tan Thuan Tay, District 7. Floor 2, about 23 m² + balcony, wifi included. Hẻm DIY ground-floor studios for annual leases. Opening 20 Dec 2026 (expected). WhatsApp/Zalo +84 912 254 657.'] },
+  { path: '/early-bird', view: 'home', noindex: true, openEarlyBird: true, title: ['Đăng ký ưu đãi Early Bird | Hẻm Nhà Living', 'Early Bird Priority Signup | Hẻm Nhà Living'], description: ['Đăng ký giữ chỗ Early Bird trước ngày khai trương (dự kiến 20/12/2026) tại Hẻm Nhà Living, Quận 7 để nhận ưu đãi độc quyền và quyền ưu tiên chọn phòng.', 'Join the Early Bird list before opening (expected 20 Dec 2026) at Hẻm Nhà Living, District 7 for exclusive perks and first pick of rooms.'] },
 ];
 
 export function languageFromPath(path: string): Language { return /^\/en(?:\/|$)/.test(path) ? 'en' : 'vi'; }

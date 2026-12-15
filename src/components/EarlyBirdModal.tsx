@@ -277,11 +277,9 @@ export default function EarlyBirdModal({ isOpen, onClose, formUrl }: EarlyBirdMo
                     <option key={key} value={key}>
                       {key === 'flexible'
                         ? (language === 'vi' ? 'Chưa chốt ngày cụ thể (Linh hoạt)' : 'Flexible dates')
-                        : key === 'mid_december'
-                          ? t.earlyBird.modal.expectedDateMidDec
-                          : key === 'festive_season'
-                            ? t.earlyBird.modal.expectedDateLateDec
-                            : t.earlyBird.modal.expectedDateEarly2027}
+                        : key === 'festive_season'
+                          ? t.earlyBird.modal.expectedDateLateDec
+                          : t.earlyBird.modal.expectedDateEarly2027}
                     </option>
                   ))}
                 </select>

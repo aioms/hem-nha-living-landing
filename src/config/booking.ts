@@ -1,16 +1,15 @@
 /** Earliest calendar date guests may check in or start a monthly stay (YYYY-MM-DD). */
-export const OPENING_DATE = '2026-12-20';
+export const OPENING_DATE = '2026-12-28';
 
-const DAY_AFTER_OPENING = '2026-12-21';
+const DAY_AFTER_OPENING = '2026-12-29';
 
 export const OPENING_DATE_ERROR = {
-  vi: 'Hẻm Nhà nhận khách từ 20/12/2026.',
-  en: 'We welcome guests from 20 Dec 2026.',
+  vi: 'Hẻm Nhà nhận khách từ 28/12/2026.',
+  en: 'We welcome guests from 28 Dec 2026.',
 } as const;
 
-/** Expected-arrival dropdown values allowed on or after opening (excludes early December). */
+/** Expected-arrival dropdown values allowed on or after opening (excludes early and mid December). */
 export const EARLY_BIRD_EXPECTED_DATE_OPTIONS = [
-  'mid_december',
   'festive_season',
   'jan_2027',
   'flexible',
@@ -18,7 +17,7 @@ export const EARLY_BIRD_EXPECTED_DATE_OPTIONS = [
 
 export type EarlyBirdExpectedDateOption = (typeof EARLY_BIRD_EXPECTED_DATE_OPTIONS)[number];
 
-export const EARLY_BIRD_DEFAULT_EXPECTED_DATE: EarlyBirdExpectedDateOption = 'mid_december';
+export const EARLY_BIRD_DEFAULT_EXPECTED_DATE: EarlyBirdExpectedDateOption = 'festive_season';
 
 export function openingDateErrorMessage(language: 'vi' | 'en'): string {
   return OPENING_DATE_ERROR[language];

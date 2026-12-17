@@ -1,4 +1,5 @@
 import Image from './Image';
+import BookingDateInput, { formatBookingDate } from './BookingDateInput';
 import { useState, useEffect } from 'react';
 import { localizedPath } from '../seo/routes';
 import { Room, BookingFormState, StayType } from '../types';
@@ -289,14 +290,12 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
                         <label className="font-sans text-xs uppercase tracking-widest text-nagi-muted mb-2 block" htmlFor="checkin">
                           {t.bookingModal.checkInLabel}
                         </label>
-                        <input
+                        <BookingDateInput
                           id="checkin"
-                          type="date"
                           value={form.checkIn}
                           min={getCheckInMinDate()}
                           onChange={e => update({ checkIn: e.target.value })}
                           aria-invalid={checkInOpeningInvalid}
-                          className="w-full rounded-nagi border border-nagi-border/30 bg-white px-4 py-3 font-sans text-sm text-nagi-cardEdge focus:outline-none focus:ring-2 focus:ring-nagi-gold/50"
                         />
                         {checkInOpeningInvalid && (
                           <p className="mt-1.5 font-sans text-xs text-red-600" role="alert">{openingDateError}</p>
@@ -306,14 +305,12 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
                         <label className="font-sans text-xs uppercase tracking-widest text-nagi-muted mb-2 block" htmlFor="checkout">
                           {t.bookingModal.checkOutLabel}
                         </label>
-                        <input
+                        <BookingDateInput
                           id="checkout"
-                          type="date"
                           value={form.checkOut}
                           min={getCheckOutMinDate(form.checkIn)}
                           onChange={e => update({ checkOut: e.target.value })}
                           aria-invalid={checkOutOpeningInvalid}
-                          className="w-full rounded-nagi border border-nagi-border/30 bg-white px-4 py-3 font-sans text-sm text-nagi-cardEdge focus:outline-none focus:ring-2 focus:ring-nagi-gold/50"
                         />
                         {checkOutOpeningInvalid && (
                           <p className="mt-1.5 font-sans text-xs text-red-600" role="alert">{openingDateError}</p>
@@ -326,14 +323,12 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
                         <label className="font-sans text-xs uppercase tracking-widest text-nagi-muted mb-2 block" htmlFor="monthstart">
                           {t.bookingModal.startDateLabel}
                         </label>
-                        <input
+                        <BookingDateInput
                           id="monthstart"
-                          type="date"
                           value={form.monthlyStartDate}
                           min={getMonthlyStartMinDate()}
                           onChange={e => update({ monthlyStartDate: e.target.value })}
                           aria-invalid={monthlyStartOpeningInvalid}
-                          className="w-full rounded-nagi border border-nagi-border/30 bg-white px-4 py-3 font-sans text-sm text-nagi-cardEdge focus:outline-none focus:ring-2 focus:ring-nagi-gold/50"
                         />
                         {monthlyDateError && (
                           <p className="mt-1.5 font-sans text-xs text-red-600" role="alert">{monthlyDateError}</p>
@@ -557,8 +552,8 @@ export default function BookingModal({ isOpen, initialRoom, onClose }: BookingMo
                       {[
                         { label: t.bookingModal.stayTypeLabel, value: form.stayType === 'short_term' ? t.bookingModal.shortTermTitle : t.bookingModal.monthlyTitle },
                         form.stayType === 'short_term'
-                          ? { label: t.bookingModal.datesLabel, value: `${form.checkIn} → ${form.checkOut}` }
-                          : { label: t.bookingModal.datesLabel, value: language === 'vi' ? `Từ ${form.monthlyStartDate} · ${form.monthlyMonths} tháng` : `From ${form.monthlyStartDate} · ${form.monthlyMonths} months` },
+                          ? { label: t.bookingModal.datesLabel, value: `${formatBookingDate(form.checkIn)} → ${formatBookingDate(form.checkOut)}` }
+                          : { label: t.bookingModal.datesLabel, value: language === 'vi' ? `Từ ${formatBookingDate(form.monthlyStartDate)} · ${form.monthlyMonths} tháng` : `From ${formatBookingDate(form.monthlyStartDate)} · ${form.monthlyMonths} months` },
                         { label: t.bookingModal.guestsLabel, value: `${form.guests} ${t.bookingModal.guestsCount}` },
                         { label: language === 'vi' ? 'Khách hàng' : 'Guest Name', value: form.fullName },
                         { label: language === 'vi' ? 'Liên hệ' : 'Contact', value: form.phone + (form.email ? ` · ${form.email}` : '') },

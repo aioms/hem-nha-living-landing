@@ -30,6 +30,36 @@ test('booking date inputs use opening min (short stay)', async ({ page }) => {
   await expect(page.locator('#checkout')).toHaveAttribute('min', OPENING_CHECKOUT_MIN);
 });
 
+test('booking date fields fit on mobile and display DD/MM/YYYY', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('/');
+  await page.getByRole('complementary', { name: /Kiểm tra phòng trống/i }).getByRole('button').click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog.getByText('DD/MM/YYYY', { exact: true })).toHaveCount(2);
+
+  const checkIn = dialog.locator('#checkin');
+  const checkOut = dialog.locator('#checkout');
+  const [left, right, bounds] = await Promise.all([
+    checkIn.boundingBox(),
+    checkOut.boundingBox(),
+    dialog.boundingBox(),
+  ]);
+  expect(left!.x + left!.width).toBeLessThan(right!.x);
+  expect(right!.x + right!.width).toBeLessThanOrEqual(bounds!.x + bounds!.width);
+
+  await checkIn.fill('2026-12-29');
+  await expect(checkOut).toHaveAttribute('min', '2026-12-30');
+  await checkOut.fill('2026-12-30');
+  await expect(dialog.getByText('29/12/2026', { exact: true })).toBeVisible();
+  await expect(dialog.getByText('30/12/2026', { exact: true })).toBeVisible();
+  await expect(dialog.getByRole('button', { name: /Tiếp tục chọn phòng/ })).toBeEnabled();
+
+  await dialog.getByRole('button', { name: 'Thuê tháng' }).click();
+  await expect(dialog.getByText('DD/MM/YYYY', { exact: true })).toBeVisible();
+  await dialog.locator('#monthstart').fill('2026-12-29');
+  await expect(dialog.getByText('29/12/2026', { exact: true })).toBeVisible();
+});
+
 test('booking blocks continue when check-in is before opening (vi)', async ({ page }) => {
   await openBookingModal(page);
   await page.locator('#checkin').fill('2026-12-01');
